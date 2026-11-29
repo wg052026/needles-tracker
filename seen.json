@@ -9136,11 +9136,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/track-jacket-tricot-sateen-3",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX217B-0.jpg?v=1776498474",
     "created": "2026-07-14",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY249B",
@@ -10352,23 +10352,6 @@
     ],
     "code": "TY123B",
     "date": "2026-09-13"
-   },
-   {
-    "id": "nep-8738189246647",
-    "title": "One-Up Shirt - Printed Flannel / Plaid",
-    "price_yen": "¥27,500",
-    "url": "https://onlinestore.nepenthes.co.jp/products/one-up-shirt-printed-flannel-plaid-6",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY304_B-GreyRed_1.jpg?v=1787986669",
-    "created": "2026-08-28",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Grey/Red",
-      "available": false
-     }
-    ],
-    "code": "TY304B",
-    "date": "2026-08-28"
    },
    {
     "id": "nep-8738188624055",
@@ -14332,23 +14315,6 @@
     "date": "2026-08-01"
    },
    {
-    "id": "nep-8693329821879",
-    "title": "Bird Shooting Cap - Shetland Wool",
-    "price_yen": "¥16,500",
-    "url": "https://onlinestore.nepenthes.co.jp/products/bird-shooting-cap-shetland-wool-3",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY064_D-Black_1.jpg?v=1785647397",
-    "created": "2026-08-01",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY064D",
-    "date": "2026-08-01"
-   },
-   {
     "id": "nep-8685771129015",
     "title": "H.D. Pant - Fringe Jacquard / Ripples",
     "price_yen": "¥42,900",
@@ -16710,6 +16676,23 @@
     ],
     "code": "TY2102A",
     "date": "2026-11-02"
+   },
+   {
+    "id": "nep-15929595756727",
+    "title": "H.D. Track Pant",
+    "price_yen": "¥30,800",
+    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8884-0.jpg?v=1793753843",
+    "created": "2026-11-04",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Polka Dot",
+      "available": true
+     }
+    ],
+    "code": "TY1492",
+    "date": "2026-11-04"
    },
    {
     "id": "nep-15929595920567",
