@@ -6688,11 +6688,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/track-jacket-tweed",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY2100A-00_b23bf96a-fba3-4d90-868d-7434a1c76690.jpg?v=1793946471",
     "created": "2026-11-02",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Brown",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY2100A",
@@ -6756,11 +6756,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/sleeveless-shirt",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8880-0.jpg?v=1793753850",
     "created": "2026-11-04",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Polka Dot",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY1490",
@@ -7836,23 +7836,6 @@
     ],
     "code": "TY349B",
     "date": "2026-08-28"
-   },
-   {
-    "id": "nep-8760530305207",
-    "title": "H.D. Track Pant - Poly Smooth",
-    "price_yen": "¥23,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant-poly-smooth-37",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY355B-0.jpg?v=1789023047",
-    "created": "2026-09-09",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": true
-     }
-    ],
-    "code": "TY355B",
-    "date": "2026-09-09"
    },
    {
     "id": "nep-8738190229687",
@@ -9128,23 +9111,6 @@
     ],
     "code": "TY359A",
     "date": "2026-07-17"
-   },
-   {
-    "id": "nep-8664290230455",
-    "title": "Track Jacket - Tricot Sateen",
-    "price_yen": "¥30,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/track-jacket-tricot-sateen-3",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX217B-0.jpg?v=1776498474",
-    "created": "2026-07-14",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY249B",
-    "date": "2026-07-14"
    },
    {
     "id": "nep-8664255463607",
@@ -10473,23 +10439,6 @@
     "date": "2026-08-01"
    },
    {
-    "id": "nep-8693348204727",
-    "title": "Boot-Cut Jean - Poly Jq.",
-    "price_yen": "¥26,400",
-    "url": "https://onlinestore.nepenthes.co.jp/products/boot-cut-jean-poly-jq-26",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY346_C-Vortex_1.jpg?v=1785648844",
-    "created": "2026-08-01",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Vortex",
-      "available": true
-     }
-    ],
-    "code": "TY346C",
-    "date": "2026-08-01"
-   },
-   {
     "id": "nep-8693333524663",
     "title": "Haori Jacket - Crepe Lame Jacquard",
     "price_yen": "¥49,500",
@@ -11354,23 +11303,6 @@
      }
     ],
     "code": "TY113A",
-    "date": "2026-09-09"
-   },
-   {
-    "id": "nep-8760495112375",
-    "title": "Baseball Cap - Poly Jq.",
-    "price_yen": "¥13,200",
-    "url": "https://onlinestore.nepenthes.co.jp/products/baseball-cap-poly-jq-33",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY072_D-Geometric_1.jpg?v=1788938185",
-    "created": "2026-09-09",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Geometric",
-      "available": true
-     }
-    ],
-    "code": "TY072D",
     "date": "2026-09-09"
    },
    {
@@ -16182,23 +16114,6 @@
      }
     ],
     "code": "TY420B",
-    "date": "2026-10-26"
-   },
-   {
-    "id": "nep-15902219436215",
-    "title": "Rabbit Fur Bucket Hat - Animal Printed",
-    "price_yen": "¥39,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/rabbit-fur-bucket-hat-animal-print-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY084_B-Tiger_1.jpg?v=1793080534",
-    "created": "2026-10-26",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Tiger",
-      "available": true
-     }
-    ],
-    "code": "TY084B",
     "date": "2026-10-26"
    },
    {
