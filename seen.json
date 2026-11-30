@@ -11159,11 +11159,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/regular-collar-l-s-polo-ctn-pique-2",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY396_C-Brown_1.jpg?v=1789007854",
     "created": "2026-09-09",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Brown",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY396C",
@@ -18879,7 +18879,7 @@
     "title": "Needles/ニードルズ　別注Zipped Track Hoody - Cotton Jersey",
     "price_yen": "¥34,000",
     "url": "https://mix.tokyo/products/7817130225",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130225-010_MAIN.jpg?v=1795028682",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130225-010_MAIN.jpg?v=1796023222",
     "created": "2026-11-09",
     "soldout": false,
     "colors": [
@@ -19064,7 +19064,7 @@
     "title": "Needles/ニードルズ　別注Track Jacket - Cotton Jersey",
     "price_yen": "¥32,000",
     "url": "https://mix.tokyo/products/7817152240",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152240-010_MAIN.jpg?v=1795028695",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152240-010_MAIN.jpg?v=1796023219",
     "created": "2026-11-05",
     "soldout": false,
     "colors": [
@@ -19191,7 +19191,7 @@
      },
      {
       "name": "グリーン",
-      "available": true
+      "available": false
      }
     ],
     "code": "",
