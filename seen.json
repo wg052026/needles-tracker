@@ -7470,11 +7470,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/rabbit-fur-cardigan-animal-printed",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY104_A-Leopard_1.jpg?v=1789282880",
     "created": "2026-09-12",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Leopard",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY104A",
@@ -16803,7 +16803,7 @@
     "title": "別注 Southern Jacket - Synthetic Leather",
     "price_yen": "¥55,000",
     "url": "https://studious.co.jp/shop/g/g116650095163/",
-    "img": "https://studious.co.jp/img/goods/S/116650095163_32a4987310d54f74baaec8f993b7cf39.png",
+    "img": "https://studious.co.jp/img/goods/S/116650095163_0c04c8e0874c496e910dc39a03f0b9af.png",
     "created": "",
     "soldout": false,
     "colors": [
@@ -18837,7 +18837,7 @@
     "title": "NEEDLES（ニードルズ） B'2nd EXCLUSIVE Zipped Track Hoody - Cotton Jersey",
     "price_yen": "¥34,000",
     "url": "https://mix.tokyo/products/7857131217",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857131217-010_MAIN.jpg?v=1795604565",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857131217-010_MAIN.jpg?v=1796107619",
     "created": "2026-11-13",
     "soldout": false,
     "colors": [
@@ -18858,7 +18858,7 @@
     "title": "NEEDLES（ニードルズ） B'2nd EXCLUSIVE 別注H.D.Track Pant - Cotton Jersey",
     "price_yen": "¥30,000",
     "url": "https://mix.tokyo/products/7857110308",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857110308-010_MAIN.jpg?v=1795604564",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857110308-010_MAIN.jpg?v=1796107621",
     "created": "2026-11-13",
     "soldout": false,
     "colors": [
@@ -19275,11 +19275,11 @@
     "url": "https://mix.tokyo/products/7846241218",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7846241218-310_MAIN.jpg?v=1791370993",
     "created": "2026-10-02",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "オリーブ",
-      "available": true
+      "available": false
      }
     ],
     "code": "",
@@ -20194,6 +20194,27 @@
     ],
     "code": "",
     "date": "2026-05-14"
+   },
+   {
+    "id": "mix-7934045847617",
+    "title": "Needles/ニードルズ　別注Track Crew Neck Shirt - Cotton Jersey",
+    "price_yen": "¥25,000",
+    "url": "https://mix.tokyo/products/7816230210",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7816230210-020_MAIN.jpg?v=1784113388",
+    "created": "2026-06-19",
+    "soldout": true,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": false
+     },
+     {
+      "name": "グレー",
+      "available": false
+     }
+    ],
+    "code": "",
+    "date": "2026-06-19"
    }
   ]
  }
