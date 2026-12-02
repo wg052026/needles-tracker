@@ -7096,11 +7096,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/string-h-d-pant-w-n-ac-tweed-1",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY152_B-Black_1.jpg?v=1793596601",
     "created": "2026-11-02",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY152B",
@@ -7462,23 +7462,6 @@
     ],
     "code": "TY376B",
     "date": "2026-10-05"
-   },
-   {
-    "id": "nep-8773607817399",
-    "title": "Rabbit Fur Cardigan - Animal Printed",
-    "price_yen": "¥104,500",
-    "url": "https://onlinestore.nepenthes.co.jp/products/rabbit-fur-cardigan-animal-printed",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY104_A-Leopard_1.jpg?v=1789282880",
-    "created": "2026-09-12",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Leopard",
-      "available": false
-     }
-    ],
-    "code": "TY104A",
-    "date": "2026-09-12"
    },
    {
     "id": "nep-8806289539255",
@@ -8575,11 +8558,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/zipped-sweat-pant-bright-jersey-17",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY368_C-Black_1.jpg?v=1785649503",
     "created": "2026-08-01",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY368C",
@@ -10479,11 +10462,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/convertible-grove-shetland-wool",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY068_A-Umber_1.jpg?v=1784879242",
     "created": "2026-07-24",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Umber",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY068A",
@@ -11151,23 +11134,6 @@
     ],
     "code": "TY123C",
     "date": "2026-09-13"
-   },
-   {
-    "id": "nep-8760543871159",
-    "title": "Regular Collar L/S Polo - Cotton Pique",
-    "price_yen": "¥16,500",
-    "url": "https://onlinestore.nepenthes.co.jp/products/regular-collar-l-s-polo-ctn-pique-2",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY396_C-Brown_1.jpg?v=1789007854",
-    "created": "2026-09-09",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Brown",
-      "available": false
-     }
-    ],
-    "code": "TY396C",
-    "date": "2026-09-09"
    },
    {
     "id": "nep-8760534892727",
@@ -12587,11 +12553,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/l-s-mock-neck-tee-wool-jersey",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY389_A-White_1.jpg?v=1791874807",
     "created": "2026-10-13",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "White",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY389A",
@@ -16446,11 +16412,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/string-h-d-pant-w-n-ac-tweed",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY152_A-Rust_1.jpg?v=1793596618",
     "created": "2026-11-02",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Rust",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY152A",
@@ -18837,7 +18803,7 @@
     "title": "NEEDLES（ニードルズ） B'2nd EXCLUSIVE Zipped Track Hoody - Cotton Jersey",
     "price_yen": "¥34,000",
     "url": "https://mix.tokyo/products/7857131217",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857131217-010_MAIN.jpg?v=1796107619",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857131217-010_MAIN.jpg?v=1796122961",
     "created": "2026-11-13",
     "soldout": false,
     "colors": [
@@ -18858,7 +18824,7 @@
     "title": "NEEDLES（ニードルズ） B'2nd EXCLUSIVE 別注H.D.Track Pant - Cotton Jersey",
     "price_yen": "¥30,000",
     "url": "https://mix.tokyo/products/7857110308",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857110308-010_MAIN.jpg?v=1796107621",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857110308-010_MAIN.jpg?v=1796122958",
     "created": "2026-11-13",
     "soldout": false,
     "colors": [
@@ -20194,27 +20160,6 @@
     ],
     "code": "",
     "date": "2026-05-14"
-   },
-   {
-    "id": "mix-7934045847617",
-    "title": "Needles/ニードルズ　別注Track Crew Neck Shirt - Cotton Jersey",
-    "price_yen": "¥25,000",
-    "url": "https://mix.tokyo/products/7816230210",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7816230210-020_MAIN.jpg?v=1784113388",
-    "created": "2026-06-19",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "ブラック",
-      "available": false
-     },
-     {
-      "name": "グレー",
-      "available": false
-     }
-    ],
-    "code": "",
-    "date": "2026-06-19"
    }
   ]
  }
