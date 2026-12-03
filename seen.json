@@ -7090,23 +7090,6 @@
     "date": "2026-11-02"
    },
    {
-    "id": "nep-15924298645687",
-    "title": "String H.D. Pant - W/N/AC Tweed",
-    "price_yen": "¥48,400",
-    "url": "https://onlinestore.nepenthes.co.jp/products/string-h-d-pant-w-n-ac-tweed-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY152_B-Black_1.jpg?v=1793596601",
-    "created": "2026-11-02",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY152B",
-    "date": "2026-11-02"
-   },
-   {
     "id": "nep-8773603000503",
     "title": "Rabbit Fur Coat - Animal Printed",
     "price_yen": "¥176,000",
@@ -8144,23 +8127,6 @@
     "date": "2025-06-26"
    },
    {
-    "id": "nep-8774891176119",
-    "title": "V Neck Cardigan - Bright Jersey",
-    "price_yen": "¥19,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/v-neck-cardigan-bright-jersey-13",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY366_B-Purple_1.jpg?v=1789273478",
-    "created": "2026-09-13",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": true
-     }
-    ],
-    "code": "TY366B",
-    "date": "2026-09-13"
-   },
-   {
     "id": "nep-8490242375863",
     "title": "V-Neck Cardigan - Bright Jersey",
     "price_yen": "¥19,800",
@@ -8399,23 +8365,6 @@
     "date": "2026-08-01"
    },
    {
-    "id": "nep-8685779910839",
-    "title": "Track Jacket - Poly Jacquard",
-    "price_yen": "¥28,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/track-jacket-poly-jq-35",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY347_A-PolkaDot_1.jpg?v=1784878130",
-    "created": "2026-07-24",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Polka Dot",
-      "available": true
-     }
-    ],
-    "code": "TY347A",
-    "date": "2026-07-24"
-   },
-   {
     "id": "nep-8672551534775",
     "title": "Track Pant - Poly Jacquard",
     "price_yen": "¥23,100",
@@ -8550,23 +8499,6 @@
     ],
     "code": "TY350A",
     "date": "2026-08-28"
-   },
-   {
-    "id": "nep-8693349810359",
-    "title": "Zipped Sweat Pant - Bright Jersey",
-    "price_yen": "¥20,900",
-    "url": "https://onlinestore.nepenthes.co.jp/products/zipped-sweat-pant-bright-jersey-17",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY368_C-Black_1.jpg?v=1785649503",
-    "created": "2026-08-01",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY368C",
-    "date": "2026-08-01"
    },
    {
     "id": "nep-8666573701303",
@@ -10456,23 +10388,6 @@
     "date": "2026-07-24"
    },
    {
-    "id": "nep-8685769195703",
-    "title": "Convertible Grove - Shetland Wool",
-    "price_yen": "¥7,700",
-    "url": "https://onlinestore.nepenthes.co.jp/products/convertible-grove-shetland-wool",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY068_A-Umber_1.jpg?v=1784879242",
-    "created": "2026-07-24",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Umber",
-      "available": false
-     }
-    ],
-    "code": "TY068A",
-    "date": "2026-07-24"
-   },
-   {
     "id": "nep-8672550420663",
     "title": "Souvenir Pant - Knit Pile",
     "price_yen": "¥35,200",
@@ -11150,23 +11065,6 @@
      }
     ],
     "code": "TY361A",
-    "date": "2026-09-09"
-   },
-   {
-    "id": "nep-8760525717687",
-    "title": "Long Point Collar Jacket - Python Velvet",
-    "price_yen": "¥57,200",
-    "url": "https://onlinestore.nepenthes.co.jp/products/long-point-collar-jkt-pythonvelvet",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY337_A-Purple_1.jpg?v=1789006311",
-    "created": "2026-09-09",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": true
-     }
-    ],
-    "code": "TY337A",
     "date": "2026-09-09"
    },
    {
@@ -12462,23 +12360,6 @@
     "date": "2026-10-13"
    },
    {
-    "id": "nep-8841720758455",
-    "title": "〈NEEDLES〉x〈A TRIBE  CALLED QUEST〉 B.B. Jacket - Wool Melton",
-    "price_yen": "¥77,000",
-    "url": "https://onlinestore.nepenthes.co.jp/products/b-b-jacket-wool-melton",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY560-0_48d6ce7b-f15c-47d6-b0b8-c136e777105c.jpg?v=1791940173",
-    "created": "2026-10-13",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY560",
-    "date": "2026-10-13"
-   },
-   {
     "id": "nep-8841710239927",
     "title": "Leggings - Wool Jersey",
     "price_yen": "¥19,800",
@@ -12544,23 +12425,6 @@
      }
     ],
     "code": "TY389B",
-    "date": "2026-10-13"
-   },
-   {
-    "id": "nep-8841709748407",
-    "title": "L/S Mock Neck Tee - Wool Jersey",
-    "price_yen": "¥18,700",
-    "url": "https://onlinestore.nepenthes.co.jp/products/l-s-mock-neck-tee-wool-jersey",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY389_A-White_1.jpg?v=1791874807",
-    "created": "2026-10-13",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "White",
-      "available": false
-     }
-    ],
-    "code": "TY389A",
     "date": "2026-10-13"
    },
    {
@@ -13803,23 +13667,6 @@
     ],
     "code": "TY175A",
     "date": "2026-08-25"
-   },
-   {
-    "id": "nep-8701052977335",
-    "title": "Windsor Collar Uncon Shirt - W/R Ombre Plaid",
-    "price_yen": "¥51,700",
-    "url": "https://onlinestore.nepenthes.co.jp/products/windsor-collar-uncon-shirt-ombre-pla",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY291_A-Lavender_1.jpg?v=1786166676",
-    "created": "2026-08-07",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Lavender",
-      "available": true
-     }
-    ],
-    "code": "TY291A",
-    "date": "2026-08-07"
    },
    {
     "id": "nep-8701052747959",
@@ -16406,23 +16253,6 @@
     "date": "2026-11-02"
    },
    {
-    "id": "nep-15924298612919",
-    "title": "String H.D. Pant - W/N/AC Tweed",
-    "price_yen": "¥48,400",
-    "url": "https://onlinestore.nepenthes.co.jp/products/string-h-d-pant-w-n-ac-tweed",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY152_A-Rust_1.jpg?v=1793596618",
-    "created": "2026-11-02",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Rust",
-      "available": false
-     }
-    ],
-    "code": "TY152A",
-    "date": "2026-11-02"
-   },
-   {
     "id": "nep-15924298875063",
     "title": "String H.D. Pant - W/N/PE Mall Stitch",
     "price_yen": "¥60,500",
@@ -18803,7 +18633,7 @@
     "title": "NEEDLES（ニードルズ） B'2nd EXCLUSIVE Zipped Track Hoody - Cotton Jersey",
     "price_yen": "¥34,000",
     "url": "https://mix.tokyo/products/7857131217",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857131217-010_MAIN.jpg?v=1796122961",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857131217-010_MAIN.jpg?v=1796209419",
     "created": "2026-11-13",
     "soldout": false,
     "colors": [
@@ -18824,7 +18654,7 @@
     "title": "NEEDLES（ニードルズ） B'2nd EXCLUSIVE 別注H.D.Track Pant - Cotton Jersey",
     "price_yen": "¥30,000",
     "url": "https://mix.tokyo/products/7857110308",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857110308-010_MAIN.jpg?v=1796122958",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857110308-010_MAIN.jpg?v=1796209412",
     "created": "2026-11-13",
     "soldout": false,
     "colors": [
@@ -18845,7 +18675,7 @@
     "title": "Needles/ニードルズ　別注Zipped Track Hoody - Cotton Jersey",
     "price_yen": "¥34,000",
     "url": "https://mix.tokyo/products/7817130225",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130225-010_MAIN.jpg?v=1796023222",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130225-010_MAIN.jpg?v=1796209416",
     "created": "2026-11-09",
     "soldout": false,
     "colors": [
@@ -19009,7 +18839,7 @@
     "title": "Needles/ニードルズ　別注H.D.Track Pant - Cotton Jersey",
     "price_yen": "¥30,000",
     "url": "https://mix.tokyo/products/7817110243",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817110243-010_MAIN.jpg?v=1795743707",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817110243-010_MAIN.jpg?v=1796209399",
     "created": "2026-11-05",
     "soldout": false,
     "colors": [
@@ -19030,7 +18860,7 @@
     "title": "Needles/ニードルズ　別注Track Jacket - Cotton Jersey",
     "price_yen": "¥32,000",
     "url": "https://mix.tokyo/products/7817152240",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152240-010_MAIN.jpg?v=1796023219",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152240-010_MAIN.jpg?v=1796209428",
     "created": "2026-11-05",
     "soldout": false,
     "colors": [
@@ -19442,11 +19272,11 @@
      },
      {
       "name": "パープル",
-      "available": true
+      "available": false
      },
      {
       "name": "ネイビー",
-      "available": true
+      "available": false
      }
     ],
     "code": "",
