@@ -5267,6 +5267,26 @@
   "nep-16000030113975": {
    "first": "2026-11-25",
    "title": "Deconstructed Sweat Balaclava"
+  },
+  "nep-16031046598839": {
+   "first": "2026-12-04",
+   "title": "〈NEEDLES〉X〈NOMA〉China Button Shirt - Hand Dye Flannel"
+  },
+  "nep-16031045910711": {
+   "first": "2026-12-04",
+   "title": "〈NEEDLES〉X〈NOMA〉Track Pant - Hand Dye Diamond Sweat"
+  },
+  "nep-16031044862135": {
+   "first": "2026-12-04",
+   "title": "〈NEEDLES〉X〈NOMA〉China Button Track Hoody - Hand Dye Diamond Sweat"
+  },
+  "nep-16031046828215": {
+   "first": "2026-12-04",
+   "title": "〈NEEDLES〉X〈NOMA〉China Button Jacket - Hand Dye Puffer"
+  },
+  "nep-16031046172855": {
+   "first": "2026-12-04",
+   "title": "〈NEEDLES〉X〈NOMA〉H.D. Track Pant - Hand Dye Diamond Sweat"
   }
  },
  "STUDIOUS": {
@@ -10853,11 +10873,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/round-collar-cardigan-solid-2",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY417_C-Charcoal_1.jpg?v=1790480742",
     "created": "2026-09-26",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Charcoal",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY417C",
@@ -12740,11 +12760,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/hooded-down-sur-coat-wax-high-den",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY168_A-Green_1.jpg?v=1790482038",
     "created": "2026-09-26",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Green",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY168A",
@@ -13216,11 +13236,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/bermuda-hat-poly-jq-39",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY071_A-PolkaDot_1.jpg?v=1788937710",
     "created": "2026-09-09",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Polka Dot",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY071A",
@@ -16591,6 +16611,91 @@
     ],
     "code": "TY1496B",
     "date": "2026-11-25"
+   },
+   {
+    "id": "nep-16031046598839",
+    "title": "〈NEEDLES〉X〈NOMA〉China Button Shirt - Hand Dye Flannel",
+    "price_yen": "¥41,800",
+    "url": "https://onlinestore.nepenthes.co.jp/products/china-button-shirt-hand-dye-flannel",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY2114-00.jpg?v=1796365420",
+    "created": "2026-12-04",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Charcoal",
+      "available": true
+     }
+    ],
+    "code": "TY2113",
+    "date": "2026-12-04"
+   },
+   {
+    "id": "nep-16031045910711",
+    "title": "〈NEEDLES〉X〈NOMA〉Track Pant - Hand Dye Diamond Sweat",
+    "price_yen": "¥46,200",
+    "url": "https://onlinestore.nepenthes.co.jp/products/track-pant-hand-dyed-sweat",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8054-00_76207944-6fdd-4a9a-a5b3-bf712b0d8ec4.jpg?v=1796365558",
+    "created": "2026-12-04",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Charcoal",
+      "available": true
+     }
+    ],
+    "code": "TY2111",
+    "date": "2026-12-04"
+   },
+   {
+    "id": "nep-16031044862135",
+    "title": "〈NEEDLES〉X〈NOMA〉China Button Track Hoody - Hand Dye Diamond Sweat",
+    "price_yen": "¥48,400",
+    "url": "https://onlinestore.nepenthes.co.jp/products/china-button-track-hoody-hand-dye-sw",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8062-0.jpg?v=1796365587",
+    "created": "2026-12-04",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Charcoal",
+      "available": true
+     }
+    ],
+    "code": "TY2110",
+    "date": "2026-12-04"
+   },
+   {
+    "id": "nep-16031046828215",
+    "title": "〈NEEDLES〉X〈NOMA〉China Button Jacket - Hand Dye Puffer",
+    "price_yen": "¥58,300",
+    "url": "https://onlinestore.nepenthes.co.jp/products/china-button-jacket-hand-dye-puff",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY2113-00.jpg?v=1796365386",
+    "created": "2026-12-04",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Charcoal",
+      "available": true
+     }
+    ],
+    "code": "TY2114",
+    "date": "2026-12-04"
+   },
+   {
+    "id": "nep-16031046172855",
+    "title": "〈NEEDLES〉X〈NOMA〉H.D. Track Pant - Hand Dye Diamond Sweat",
+    "price_yen": "¥49,500",
+    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant-hand-dyed-sweat",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8049-00.jpg?v=1796365533",
+    "created": "2026-12-04",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Charcoal",
+      "available": true
+     }
+    ],
+    "code": "TY2112",
+    "date": "2026-12-04"
    }
   ],
   "STUDIOUS": [
@@ -18639,7 +18744,7 @@
     "colors": [
      {
       "name": "ブラック",
-      "available": true
+      "available": false
      },
      {
       "name": "オートミール",
@@ -19483,11 +19588,11 @@
     "url": "https://mix.tokyo/products/7846274288",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7846274288-010_MAIN.jpg?v=1788951778",
     "created": "2026-09-04",
-    "soldout": true,
+    "soldout": false,
     "colors": [
      {
       "name": "ブラック",
-      "available": false
+      "available": true
      }
     ],
     "code": "",
