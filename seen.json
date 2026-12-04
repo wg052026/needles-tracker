@@ -5270,23 +5270,23 @@
   },
   "nep-16031046598839": {
    "first": "2026-12-04",
-   "title": "〈NEEDLES〉X〈NOMA〉China Button Shirt - Hand Dye Flannel"
+   "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 China Button Shirt - Hand Dye Flannel"
   },
   "nep-16031045910711": {
    "first": "2026-12-04",
-   "title": "〈NEEDLES〉X〈NOMA〉Track Pant - Hand Dye Diamond Sweat"
+   "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 Track Pant - Hand Dye Diamond Sweat"
   },
   "nep-16031044862135": {
    "first": "2026-12-04",
-   "title": "〈NEEDLES〉X〈NOMA〉China Button Track Hoody - Hand Dye Diamond Sweat"
+   "title": "〈NEEDLES〉X〈NÒMARHYTHM TEXTILE〉 China Button Track Hoody - Hand Dye Diamond Sweat"
   },
   "nep-16031046828215": {
    "first": "2026-12-04",
-   "title": "〈NEEDLES〉X〈NOMA〉China Button Jacket - Hand Dye Puffer"
+   "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 China Button Jacket - Hand Dye Puffer"
   },
   "nep-16031046172855": {
    "first": "2026-12-04",
-   "title": "〈NEEDLES〉X〈NOMA〉H.D. Track Pant - Hand Dye Diamond Sweat"
+   "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 H.D. Track Pant - Hand Dye Diamond Sweat"
   }
  },
  "STUDIOUS": {
@@ -10867,23 +10867,6 @@
     "date": "2026-09-28"
    },
    {
-    "id": "nep-8806290096311",
-    "title": "Round Collar Cardigan - Solid",
-    "price_yen": "¥41,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/round-collar-cardigan-solid-2",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY417_C-Charcoal_1.jpg?v=1790480742",
-    "created": "2026-09-26",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Charcoal",
-      "available": false
-     }
-    ],
-    "code": "TY417C",
-    "date": "2026-09-26"
-   },
-   {
     "id": "nep-8806288031927",
     "title": "Work Shirt - W/L Shadow Plaid",
     "price_yen": "¥42,900",
@@ -12754,23 +12737,6 @@
     "date": "2026-09-26"
    },
    {
-    "id": "nep-8806286000311",
-    "title": "Hooded Down Sur Coat - Waxed High Density",
-    "price_yen": "¥104,500",
-    "url": "https://onlinestore.nepenthes.co.jp/products/hooded-down-sur-coat-wax-high-den",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY168_A-Green_1.jpg?v=1790482038",
-    "created": "2026-09-26",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Green",
-      "available": false
-     }
-    ],
-    "code": "TY168A",
-    "date": "2026-09-26"
-   },
-   {
     "id": "nep-8792630984887",
     "title": "Classic Shirt - Hibiscus Jacquard",
     "price_yen": "¥45,100",
@@ -13230,23 +13196,6 @@
     "date": "2026-09-09"
    },
    {
-    "id": "nep-8760493605047",
-    "title": "Bermuda Hat - Poly Jq.",
-    "price_yen": "¥11,000",
-    "url": "https://onlinestore.nepenthes.co.jp/products/bermuda-hat-poly-jq-39",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY071_A-PolkaDot_1.jpg?v=1788937710",
-    "created": "2026-09-09",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Polka Dot",
-      "available": false
-     }
-    ],
-    "code": "TY071A",
-    "date": "2026-09-09"
-   },
-   {
     "id": "nep-8738188755127",
     "title": "Cowboy One-Up Shirt - Sheeting / Printed",
     "price_yen": "¥23,100",
@@ -13669,23 +13618,6 @@
      }
     ],
     "code": "TY175B",
-    "date": "2026-08-25"
-   },
-   {
-    "id": "nep-8732033450167",
-    "title": "Half Zipped Pullover Hoody - Wool Shaggy",
-    "price_yen": "¥53,900",
-    "url": "https://onlinestore.nepenthes.co.jp/products/half-zipped-pullover-hoody-shaggy",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY175_A-Purple_1.jpg?v=1787722166",
-    "created": "2026-08-25",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": true
-     }
-    ],
-    "code": "TY175A",
     "date": "2026-08-25"
    },
    {
@@ -16614,7 +16546,7 @@
    },
    {
     "id": "nep-16031046598839",
-    "title": "〈NEEDLES〉X〈NOMA〉China Button Shirt - Hand Dye Flannel",
+    "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 China Button Shirt - Hand Dye Flannel",
     "price_yen": "¥41,800",
     "url": "https://onlinestore.nepenthes.co.jp/products/china-button-shirt-hand-dye-flannel",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY2114-00.jpg?v=1796365420",
@@ -16631,7 +16563,7 @@
    },
    {
     "id": "nep-16031045910711",
-    "title": "〈NEEDLES〉X〈NOMA〉Track Pant - Hand Dye Diamond Sweat",
+    "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 Track Pant - Hand Dye Diamond Sweat",
     "price_yen": "¥46,200",
     "url": "https://onlinestore.nepenthes.co.jp/products/track-pant-hand-dyed-sweat",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8054-00_76207944-6fdd-4a9a-a5b3-bf712b0d8ec4.jpg?v=1796365558",
@@ -16648,7 +16580,7 @@
    },
    {
     "id": "nep-16031044862135",
-    "title": "〈NEEDLES〉X〈NOMA〉China Button Track Hoody - Hand Dye Diamond Sweat",
+    "title": "〈NEEDLES〉X〈NÒMARHYTHM TEXTILE〉 China Button Track Hoody - Hand Dye Diamond Sweat",
     "price_yen": "¥48,400",
     "url": "https://onlinestore.nepenthes.co.jp/products/china-button-track-hoody-hand-dye-sw",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8062-0.jpg?v=1796365587",
@@ -16665,7 +16597,7 @@
    },
    {
     "id": "nep-16031046828215",
-    "title": "〈NEEDLES〉X〈NOMA〉China Button Jacket - Hand Dye Puffer",
+    "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 China Button Jacket - Hand Dye Puffer",
     "price_yen": "¥58,300",
     "url": "https://onlinestore.nepenthes.co.jp/products/china-button-jacket-hand-dye-puff",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY2113-00.jpg?v=1796365386",
@@ -16682,7 +16614,7 @@
    },
    {
     "id": "nep-16031046172855",
-    "title": "〈NEEDLES〉X〈NOMA〉H.D. Track Pant - Hand Dye Diamond Sweat",
+    "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 H.D. Track Pant - Hand Dye Diamond Sweat",
     "price_yen": "¥49,500",
     "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant-hand-dyed-sweat",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8049-00.jpg?v=1796365533",
@@ -18822,7 +18754,7 @@
     "title": "NEEDLES×The Make Happy Studio/ニードルス/H.D.Track Pant-PolySmoth ”TMHS”",
     "price_yen": "¥22,000",
     "url": "https://mix.tokyo/products/7887110303",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7887110303-080_MAIN.jpg?v=1795777540",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7887110303-010_MAIN.jpg?v=1796382189",
     "created": "2026-11-04",
     "soldout": false,
     "colors": [
