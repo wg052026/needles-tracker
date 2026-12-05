@@ -5270,23 +5270,23 @@
   },
   "nep-16031046598839": {
    "first": "2026-12-04",
-   "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 China Button Shirt - Hand Dye Flannel"
+   "title": "China Button Shirt - Hand Dye Flannel"
   },
   "nep-16031045910711": {
    "first": "2026-12-04",
-   "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 Track Pant - Hand Dye Diamond Sweat"
+   "title": "Track Pant - Hand Dye Diamond Sweat"
   },
   "nep-16031044862135": {
    "first": "2026-12-04",
-   "title": "〈NEEDLES〉X〈NÒMARHYTHM TEXTILE〉 China Button Track Hoody - Hand Dye Diamond Sweat"
+   "title": "China Button Track Hoody - Hand Dye Diamond Sweat"
   },
   "nep-16031046828215": {
    "first": "2026-12-04",
-   "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 China Button Jacket - Hand Dye Puffer"
+   "title": "China Button Jacket - Hand Dye Puffer"
   },
   "nep-16031046172855": {
    "first": "2026-12-04",
-   "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 H.D. Track Pant - Hand Dye Diamond Sweat"
+   "title": "H.D. Track Pant - Hand Dye Diamond Sweat"
   }
  },
  "STUDIOUS": {
@@ -5973,6 +5973,18 @@
   "stu-g116650095163": {
    "first": "2026-11-28",
    "title": "別注 Southern Jacket - Synthetic Leather"
+  },
+  "stu-g116623022135": {
+   "first": "2026-12-05",
+   "title": "別注 Track Crew Neck Shirt - Cotton Sweat"
+  },
+  "stu-g116640031041": {
+   "first": "2026-12-05",
+   "title": "別注 H.D. Track Pant - C/PE Velour"
+  },
+  "stu-g116658008045": {
+   "first": "2026-12-05",
+   "title": "別注 Track Jacket - C/PE Velour"
   }
  },
  "MIX.TOKYO": {
@@ -16546,7 +16558,7 @@
    },
    {
     "id": "nep-16031046598839",
-    "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 China Button Shirt - Hand Dye Flannel",
+    "title": "China Button Shirt - Hand Dye Flannel",
     "price_yen": "¥41,800",
     "url": "https://onlinestore.nepenthes.co.jp/products/china-button-shirt-hand-dye-flannel",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY2114-00.jpg?v=1796365420",
@@ -16563,7 +16575,7 @@
    },
    {
     "id": "nep-16031045910711",
-    "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 Track Pant - Hand Dye Diamond Sweat",
+    "title": "Track Pant - Hand Dye Diamond Sweat",
     "price_yen": "¥46,200",
     "url": "https://onlinestore.nepenthes.co.jp/products/track-pant-hand-dyed-sweat",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8054-00_76207944-6fdd-4a9a-a5b3-bf712b0d8ec4.jpg?v=1796365558",
@@ -16580,7 +16592,7 @@
    },
    {
     "id": "nep-16031044862135",
-    "title": "〈NEEDLES〉X〈NÒMARHYTHM TEXTILE〉 China Button Track Hoody - Hand Dye Diamond Sweat",
+    "title": "China Button Track Hoody - Hand Dye Diamond Sweat",
     "price_yen": "¥48,400",
     "url": "https://onlinestore.nepenthes.co.jp/products/china-button-track-hoody-hand-dye-sw",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8062-0.jpg?v=1796365587",
@@ -16597,7 +16609,7 @@
    },
    {
     "id": "nep-16031046828215",
-    "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 China Button Jacket - Hand Dye Puffer",
+    "title": "China Button Jacket - Hand Dye Puffer",
     "price_yen": "¥58,300",
     "url": "https://onlinestore.nepenthes.co.jp/products/china-button-jacket-hand-dye-puff",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY2113-00.jpg?v=1796365386",
@@ -16614,7 +16626,7 @@
    },
    {
     "id": "nep-16031046172855",
-    "title": "〈NEEDLES〉X 〈NÒMARHYTHM TEXTILE〉 H.D. Track Pant - Hand Dye Diamond Sweat",
+    "title": "H.D. Track Pant - Hand Dye Diamond Sweat",
     "price_yen": "¥49,500",
     "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant-hand-dyed-sweat",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8049-00.jpg?v=1796365533",
@@ -16631,6 +16643,69 @@
    }
   ],
   "STUDIOUS": [
+   {
+    "id": "stu-g116623022135",
+    "title": "別注 Track Crew Neck Shirt - Cotton Sweat",
+    "price_yen": "¥27,500",
+    "url": "https://studious.co.jp/shop/g/g116623022135/",
+    "img": "https://studious.co.jp/img/goods/S/116623022135_e6ac4d5b04ed4a29b84963437e9ef16e.jpg",
+    "created": "",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "",
+      "available": null
+     },
+     {
+      "name": "",
+      "available": null
+     }
+    ],
+    "code": "TY1596",
+    "date": "2026-12-05"
+   },
+   {
+    "id": "stu-g116640031041",
+    "title": "別注 H.D. Track Pant - C/PE Velour",
+    "price_yen": "¥31,900",
+    "url": "https://studious.co.jp/shop/g/g116640031041/",
+    "img": "https://studious.co.jp/img/goods/S/116640031041_3c08cc610e9f4fe186692fb60ffe0130.jpg",
+    "created": "",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "",
+      "available": null
+     },
+     {
+      "name": "",
+      "available": null
+     }
+    ],
+    "code": "TY1595",
+    "date": "2026-12-05"
+   },
+   {
+    "id": "stu-g116658008045",
+    "title": "別注 Track Jacket - C/PE Velour",
+    "price_yen": "¥34,100",
+    "url": "https://studious.co.jp/shop/g/g116658008045/",
+    "img": "https://studious.co.jp/img/goods/S/116658008045_080bec8be74645b28e3cc6824032b481.jpg",
+    "created": "",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "",
+      "available": null
+     },
+     {
+      "name": "",
+      "available": null
+     }
+    ],
+    "code": "TY1594",
+    "date": "2026-12-05"
+   },
    {
     "id": "stu-g116650095163",
     "title": "別注 Southern Jacket - Synthetic Leather",
@@ -16676,6 +16751,40 @@
     ],
     "code": "TY1597",
     "date": "2026-11-18"
+   },
+   {
+    "id": "stu-g116581001160",
+    "title": "別注 Nylon Cap - Papillon Embroidery BLACK",
+    "price_yen": "¥12,100",
+    "url": "https://studious.co.jp/shop/g/g116581001160/",
+    "img": "https://studious.co.jp/img/goods/S/116581001160_f558c746c3f54cb4814ad63a7850cafb.jpg",
+    "created": "",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "",
+      "available": null
+     }
+    ],
+    "code": "SX1558",
+    "date": "2026-07-14"
+   },
+   {
+    "id": "stu-g116581001170",
+    "title": "別注 Nylon Cap - Papillon Embroidery IVORY",
+    "price_yen": "¥12,100",
+    "url": "https://studious.co.jp/shop/g/g116581001170/",
+    "img": "https://studious.co.jp/img/goods/S/116581001170_c0cd71c8a12844058bdf7643dfddd151.jpg",
+    "created": "",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "",
+      "available": null
+     }
+    ],
+    "code": "SX1558",
+    "date": "2026-07-14"
    },
    {
     "id": "stu-g116658007162",
@@ -16731,40 +16840,6 @@
     ],
     "code": "RW1598",
     "date": "2026-11-12"
-   },
-   {
-    "id": "stu-g116581001160",
-    "title": "別注 Nylon Cap - Papillon Embroidery BLACK",
-    "price_yen": "¥12,100",
-    "url": "https://studious.co.jp/shop/g/g116581001160/",
-    "img": "https://studious.co.jp/img/goods/S/116581001160_f558c746c3f54cb4814ad63a7850cafb.jpg",
-    "created": "",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "",
-      "available": null
-     }
-    ],
-    "code": "SX1558",
-    "date": "2026-07-14"
-   },
-   {
-    "id": "stu-g116581001170",
-    "title": "別注 Nylon Cap - Papillon Embroidery IVORY",
-    "price_yen": "¥12,100",
-    "url": "https://studious.co.jp/shop/g/g116581001170/",
-    "img": "https://studious.co.jp/img/goods/S/116581001170_c0cd71c8a12844058bdf7643dfddd151.jpg",
-    "created": "",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "",
-      "available": null
-     }
-    ],
-    "code": "SX1558",
-    "date": "2026-07-14"
    },
    {
     "id": "stu-g116585002160",
@@ -18531,98 +18606,9 @@
      {
       "name": "",
       "available": null
-     },
-     {
-      "name": "",
-      "available": null
      }
     ],
     "code": "PU293",
-    "date": "2026-06-03"
-   },
-   {
-    "id": "stu-g114545018263",
-    "title": "〈別注〉Track Pant - Poly Smooth",
-    "price_yen": "¥23,100",
-    "url": "https://studious.co.jp/shop/g/g114545018263/",
-    "img": "https://studious.co.jp/img/goods/S/114545018263_aefad60d6e3942c1992709179f811d92.jpg",
-    "created": "",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "",
-      "available": null
-     }
-    ],
-    "code": "MR461",
-    "date": "2026-06-03"
-   },
-   {
-    "id": "stu-g114545019263",
-    "title": "〈別注〉Narrow Track  Pant - Poly Smooth",
-    "price_yen": "¥23,100",
-    "url": "https://studious.co.jp/shop/g/g114545019263/",
-    "img": "https://studious.co.jp/img/goods/S/114545019263_5e28e1df751647ebb453ae43ac138b9a.jpg",
-    "created": "",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "",
-      "available": null
-     }
-    ],
-    "code": "MR462",
-    "date": "2026-06-03"
-   },
-   {
-    "id": "stu-g114240023635",
-    "title": "Fringe Boot-Cut Track Pant - Poly Kersey",
-    "price_yen": "¥25,300",
-    "url": "https://studious.co.jp/shop/g/g114240023635/",
-    "img": "https://studious.co.jp/img/goods/S/114240023634_ca1c06e52f7e41c699c6d89cb8b9f1ef.jpg",
-    "created": "",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "",
-      "available": null
-     }
-    ],
-    "code": "OT199",
-    "date": "2026-06-03"
-   },
-   {
-    "id": "stu-g114240278213",
-    "title": "<別注>Track Pant - Poly Smooth",
-    "price_yen": "¥23,100",
-    "url": "https://studious.co.jp/shop/g/g114240278213/",
-    "img": "https://studious.co.jp/img/goods/S/114240278213_8e4939a277274189ae533a5d6fed7c02.jpg",
-    "created": "",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "",
-      "available": null
-     }
-    ],
-    "code": "NS1525",
-    "date": "2026-06-03"
-   },
-   {
-    "id": "stu-g114240281633",
-    "title": "〈別注〉 Track Pants",
-    "price_yen": "¥23,100",
-    "url": "https://studious.co.jp/shop/g/g114240281633/",
-    "img": "https://studious.co.jp/img/goods/S/114240281633_c1d41824e2b045b08edd819f82c1ac8a.jpg",
-    "created": "",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "",
-      "available": null
-     }
-    ],
-    "code": "OT1549",
     "date": "2026-06-03"
    }
   ],
