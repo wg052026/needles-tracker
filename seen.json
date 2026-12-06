@@ -8658,11 +8658,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/mock-neck-shirt-bright-jersey-4",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY367_B-Purple_1.jpg?v=1789273360",
     "created": "2026-09-13",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Purple",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY367B",
@@ -8939,23 +8939,6 @@
     ],
     "code": "TY258A",
     "date": "2026-08-14"
-   },
-   {
-    "id": "nep-8701051601079",
-    "title": "Track & Field Pant - Double Knit",
-    "price_yen": "¥23,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/track-field-pant-double-knit-2",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY248_C-Black_1.jpg?v=1786166200",
-    "created": "2026-08-07",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY248C",
-    "date": "2026-08-07"
    },
    {
     "id": "nep-8693330116791",
@@ -9551,23 +9534,6 @@
     ],
     "code": "TY074",
     "date": "2026-10-05"
-   },
-   {
-    "id": "nep-8792631345335",
-    "title": "Jodhpurs Track Pant - Poly Smooth",
-    "price_yen": "¥23,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/jodhpurs-track-pant-poly-smooth-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY356_B-Purple_1.jpg?v=1789878158",
-    "created": "2026-09-19",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": false
-     }
-    ],
-    "code": "TY356B",
-    "date": "2026-09-19"
    },
    {
     "id": "nep-8792630853815",
@@ -10545,11 +10511,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/field-short-cotton-ripstop-5",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX159C-0.jpg?v=1772948155",
     "created": "2026-07-14",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Woodland",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY206C",
