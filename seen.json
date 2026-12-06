@@ -9559,11 +9559,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/jodhpurs-track-pant-poly-smooth-1",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY356_B-Purple_1.jpg?v=1789878158",
     "created": "2026-09-19",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Purple",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY356B",
@@ -18641,7 +18641,7 @@
     "url": "https://mix.tokyo/products/7857131217",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857131217-010_MAIN.jpg?v=1796209419",
     "created": "2026-11-13",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "ブラック",
@@ -18649,7 +18649,7 @@
      },
      {
       "name": "オートミール",
-      "available": true
+      "available": false
      }
     ],
     "code": "",
