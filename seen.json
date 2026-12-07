@@ -8652,23 +8652,6 @@
     "date": "2026-09-26"
    },
    {
-    "id": "nep-8774891405495",
-    "title": "Mock Neck Shirt - Bright Jersey",
-    "price_yen": "¥18,700",
-    "url": "https://onlinestore.nepenthes.co.jp/products/mock-neck-shirt-bright-jersey-4",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY367_B-Purple_1.jpg?v=1789273360",
-    "created": "2026-09-13",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": false
-     }
-    ],
-    "code": "TY367B",
-    "date": "2026-09-13"
-   },
-   {
     "id": "nep-8760551243959",
     "title": "Mohair Cardigan - Snowflake",
     "price_yen": "¥34,100",
@@ -10502,23 +10485,6 @@
      }
     ],
     "code": "TY207B",
-    "date": "2026-07-14"
-   },
-   {
-    "id": "nep-8664270176439",
-    "title": "Field Short - Cotton Ripstop",
-    "price_yen": "¥28,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/field-short-cotton-ripstop-5",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX159C-0.jpg?v=1772948155",
-    "created": "2026-07-14",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Woodland",
-      "available": false
-     }
-    ],
-    "code": "TY206C",
     "date": "2026-07-14"
    },
    {
@@ -15809,23 +15775,6 @@
     "date": "2026-10-26"
    },
    {
-    "id": "nep-15902219632823",
-    "title": "Rabbit Fur Mat Bomber Cap - Animal Printed",
-    "price_yen": "¥57,200",
-    "url": "https://onlinestore.nepenthes.co.jp/products/rabbit-fur-mat-bomber-cap-animal-p-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY085_B-Tiger_1.jpg?v=1793080405",
-    "created": "2026-10-26",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Tiger",
-      "available": true
-     }
-    ],
-    "code": "TY085B",
-    "date": "2026-10-26"
-   },
-   {
     "id": "nep-15902268752055",
     "title": "〈NEEDLES〉x〈WOBURN WALK〉Track Pant - Poly Smooth",
     "price_yen": "¥24,200",
@@ -18607,7 +18556,7 @@
     "url": "https://mix.tokyo/products/7857131217",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857131217-010_MAIN.jpg?v=1796209419",
     "created": "2026-11-13",
-    "soldout": true,
+    "soldout": false,
     "colors": [
      {
       "name": "ブラック",
@@ -18615,7 +18564,7 @@
      },
      {
       "name": "オートミール",
-      "available": false
+      "available": true
      }
     ],
     "code": "",
