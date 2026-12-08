@@ -6737,11 +6737,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/deconstructed-h-d-sweat-pant-6",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY377_A-H.Grey_1.jpg?v=1791176976",
     "created": "2026-10-05",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "H. Grey",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY377A",
@@ -7001,23 +7001,6 @@
     ],
     "code": "TY2103A",
     "date": "2026-11-02"
-   },
-   {
-    "id": "nep-15929595691191",
-    "title": "Pleated Skirt",
-    "price_yen": "¥31,900",
-    "url": "https://onlinestore.nepenthes.co.jp/products/pleated-skirt",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8892-0.jpg?v=1793753847",
-    "created": "2026-11-04",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Polka Dot",
-      "available": true
-     }
-    ],
-    "code": "TY1491",
-    "date": "2026-11-04"
    },
    {
     "id": "nep-8859735228599",
@@ -7513,6 +7496,40 @@
     "date": "2026-09-26"
    },
    {
+    "id": "nep-8760530043063",
+    "title": "H.D. Track Pant - Poly Smooth",
+    "price_yen": "¥23,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant-poly-smooth-36",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY355A-0.jpg?v=1789023071",
+    "created": "2026-09-09",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Navy",
+      "available": true
+     }
+    ],
+    "code": "TY355A",
+    "date": "2026-09-09"
+   },
+   {
+    "id": "nep-8738190000311",
+    "title": "Track Jacket - Poly Smooth",
+    "price_yen": "¥28,600",
+    "url": "https://onlinestore.nepenthes.co.jp/products/track-jacket-poly-smooth-38",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY349_A-Navy_1.jpg?v=1787986053",
+    "created": "2026-08-28",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Navy",
+      "available": true
+     }
+    ],
+    "code": "TY349A",
+    "date": "2026-08-28"
+   },
+   {
     "id": "nep-8735646384311",
     "title": "〈NEEDLES〉 x 〈BROOKS BROTHERS〉Mohair V Neck Sweater - Argyle",
     "price_yen": "¥49,500",
@@ -7613,6 +7630,23 @@
     ],
     "code": "TY210A",
     "date": "2026-07-08"
+   },
+   {
+    "id": "nep-8792631738551",
+    "title": "Deconstructed H.D. Sweat Pant",
+    "price_yen": "¥46,200",
+    "url": "https://onlinestore.nepenthes.co.jp/products/deconstructed-h-d-sweat-pant-4",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY377_C-ForestGreen_1.jpg?v=1789878228",
+    "created": "2026-09-19",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Forest",
+      "available": true
+     }
+    ],
+    "code": "TY377C",
+    "date": "2026-09-19"
    },
    {
     "id": "nep-8733367533751",
@@ -7938,6 +7972,23 @@
     "date": "2026-07-08"
    },
    {
+    "id": "nep-8687352021175",
+    "title": "〈NEEDLES〉x〈FILA〉Ventisei Track Jacket",
+    "price_yen": "¥28,600",
+    "url": "https://onlinestore.nepenthes.co.jp/products/ventisei-track-jacket-2",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY532_C-Black_0.jpg?v=1785114726",
+    "created": "2026-07-27",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Black",
+      "available": true
+     }
+    ],
+    "code": "TY532C",
+    "date": "2026-07-27"
+   },
+   {
     "id": "nep-8664293540023",
     "title": "L/S Crew Neck Tee - Poly Jersey",
     "price_yen": "¥13,200",
@@ -7953,6 +8004,23 @@
     ],
     "code": "TY401C",
     "date": "2026-07-14"
+   },
+   {
+    "id": "nep-8687351890103",
+    "title": "〈NEEDLES〉x〈FILA〉Ventisei Track Jacket",
+    "price_yen": "¥28,600",
+    "url": "https://onlinestore.nepenthes.co.jp/products/ventisei-track-jacket",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY532_A-Blue_0.jpg?v=1785114644",
+    "created": "2026-07-27",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Blue",
+      "available": true
+     }
+    ],
+    "code": "TY532A",
+    "date": "2026-07-27"
    },
    {
     "id": "nep-8654463271095",
@@ -8040,6 +8108,23 @@
     "date": "2026-09-09"
    },
    {
+    "id": "nep-8687352086711",
+    "title": "〈NEEDLES〉x〈FILA〉Ventisei Track Pant",
+    "price_yen": "¥23,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/ventisei-track-pant",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY533_A-Blue_0.jpg?v=1785114767",
+    "created": "2026-07-27",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Blue",
+      "available": true
+     }
+    ],
+    "code": "TY533A",
+    "date": "2026-07-27"
+   },
+   {
     "id": "nep-7907050487991",
     "title": "Bit Tassel Velvet Slip-In",
     "price_yen": "¥28,600",
@@ -8055,6 +8140,23 @@
     ],
     "code": "QV442B",
     "date": "2024-12-11"
+   },
+   {
+    "id": "nep-8687352217783",
+    "title": "〈NEEDLES〉x〈FILA〉Ventisei Track Pant",
+    "price_yen": "¥23,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/ventisei-track-pant-2",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY533_C-Black_0.jpg?v=1785114969",
+    "created": "2026-07-27",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Black",
+      "available": true
+     }
+    ],
+    "code": "TY533C",
+    "date": "2026-07-27"
    },
    {
     "id": "nep-8672551305399",
@@ -8157,6 +8259,23 @@
     ],
     "code": "RW2005E",
     "date": "2025-06-26"
+   },
+   {
+    "id": "nep-8666554663095",
+    "title": "Rib Socks - Shetland Wool",
+    "price_yen": "¥4,180",
+    "url": "https://onlinestore.nepenthes.co.jp/products/rib-socks-shetland-wool-3",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY067_D-Black_1.jpg?v=1784172139",
+    "created": "2026-07-15",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Black",
+      "available": true
+     }
+    ],
+    "code": "TY067D",
+    "date": "2026-07-15"
    },
    {
     "id": "nep-8490242375863",
@@ -8550,6 +8669,23 @@
     "date": "2026-07-15"
    },
    {
+    "id": "nep-8666554499255",
+    "title": "Rib Socks - Shetland Wool",
+    "price_yen": "¥4,180",
+    "url": "https://onlinestore.nepenthes.co.jp/products/rib-socks-shetland-wool",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY067_A-Umber_1.jpg?v=1784172085",
+    "created": "2026-07-15",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Umber",
+      "available": true
+     }
+    ],
+    "code": "TY067A",
+    "date": "2026-07-15"
+   },
+   {
     "id": "nep-8664293310647",
     "title": "L/S Crew Neck Tee - Poly Jersey",
     "price_yen": "¥13,200",
@@ -8939,6 +9075,23 @@
     ],
     "code": "TY065D",
     "date": "2026-08-01"
+   },
+   {
+    "id": "nep-8687352119479",
+    "title": "〈NEEDLES〉x〈FILA〉Ventisei Track Pant",
+    "price_yen": "¥23,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/ventisei-track-pant-1",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY533_B-Pink_0_e7b0eba4-0237-48d0-8bda-8c064a61e45e.jpg?v=1785458428",
+    "created": "2026-07-27",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Pink",
+      "available": true
+     }
+    ],
+    "code": "TY533B",
+    "date": "2026-07-27"
    },
    {
     "id": "nep-8685781057719",
@@ -10256,11 +10409,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/h-d-pant-jean-13oz-python-jacq-1",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY224_B-Black_1.jpg?v=1786165273",
     "created": "2026-08-07",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY224B",
@@ -10845,23 +10998,6 @@
     "date": "2026-09-19"
    },
    {
-    "id": "nep-8774891995319",
-    "title": "H.D. Sweat Pant - Cotton Jacquard/Python",
-    "price_yen": "¥42,900",
-    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-sweat-pant-cotton-jq-python-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY379_B-Black_1.jpg?v=1789273187",
-    "created": "2026-09-13",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY379B",
-    "date": "2026-09-13"
-   },
-   {
     "id": "nep-8774891831479",
     "title": "H.D. Sweat Pant - Cotton Jacquard/Python",
     "price_yen": "¥42,900",
@@ -10902,11 +11038,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/crew-sweat-shirt-cotton-jq-python",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY378_A-Dk.Purple_1.jpg?v=1789273285",
     "created": "2026-09-13",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Dk. Purple",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY378A",
@@ -10970,11 +11106,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/frisco-vest-heavy-twill",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY217_A-Purple_1.jpg?v=1789273798",
     "created": "2026-09-13",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Purple",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY217A",
@@ -11318,23 +11454,6 @@
      }
     ],
     "code": "TY368B",
-    "date": "2026-08-01"
-   },
-   {
-    "id": "nep-8693334442167",
-    "title": "Widespread Collar Shirt - Wool Shaggy",
-    "price_yen": "¥41,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/widespread-collar-shirt-woolshaggy",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY177_A-Purple_1.jpg?v=1785648072",
-    "created": "2026-08-01",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": false
-     }
-    ],
-    "code": "TY177A",
     "date": "2026-08-01"
    },
    {
@@ -15296,23 +15415,6 @@
      }
     ],
     "code": "TY253B",
-    "date": "2026-10-19"
-   },
-   {
-    "id": "nep-8855960060087",
-    "title": "Warm Up Boot-Cut Pant - PE/W Gabardine",
-    "price_yen": "¥35,200",
-    "url": "https://onlinestore.nepenthes.co.jp/products/warm-up-boot-cut-pant-pe-w-gabardine-2",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY253_C-Black_1.jpg?v=1792394422",
-    "created": "2026-10-19",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY253C",
     "date": "2026-10-19"
    },
    {
