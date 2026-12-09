@@ -6731,23 +6731,6 @@
     "date": "2026-10-19"
    },
    {
-    "id": "nep-8825503776951",
-    "title": "Deconstructed H.D. Sweat Pant",
-    "price_yen": "¥46,200",
-    "url": "https://onlinestore.nepenthes.co.jp/products/deconstructed-h-d-sweat-pant-6",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY377_A-H.Grey_1.jpg?v=1791176976",
-    "created": "2026-10-05",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "H. Grey",
-      "available": false
-     }
-    ],
-    "code": "TY377A",
-    "date": "2026-10-05"
-   },
-   {
     "id": "nep-8672552517815",
     "title": "Rib Collar Track Jacket - C/PE Velour",
     "price_yen": "¥34,100",
@@ -9281,6 +9264,23 @@
     "date": "2026-09-26"
    },
    {
+    "id": "nep-8792631214263",
+    "title": "Jodhpurs Track Pant - Poly Smooth",
+    "price_yen": "¥23,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/jodhpurs-track-pant-poly-smooth",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY356_A-Navy_1.jpg?v=1789878114",
+    "created": "2026-09-19",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Navy",
+      "available": true
+     }
+    ],
+    "code": "TY356A",
+    "date": "2026-09-19"
+   },
+   {
     "id": "nep-8774891208887",
     "title": "V Neck Cardigan - Bright Jersey",
     "price_yen": "¥19,800",
@@ -10403,23 +10403,6 @@
     "date": "2026-08-07"
    },
    {
-    "id": "nep-8701050257591",
-    "title": "H.D. Pant - Jean / 13oz Python Jacquard",
-    "price_yen": "¥37,400",
-    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-pant-jean-13oz-python-jacq-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY224_B-Black_1.jpg?v=1786165273",
-    "created": "2026-08-07",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY224B",
-    "date": "2026-08-07"
-   },
-   {
     "id": "nep-8693349318839",
     "title": "Sarouel Track Pant - Bright Jersey",
     "price_yen": "¥23,100",
@@ -11032,23 +11015,6 @@
     "date": "2026-09-13"
    },
    {
-    "id": "nep-8774891733175",
-    "title": "Crew Sweat Shirt - Cotton Jacquard/Python",
-    "price_yen": "¥37,400",
-    "url": "https://onlinestore.nepenthes.co.jp/products/crew-sweat-shirt-cotton-jq-python",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY378_A-Dk.Purple_1.jpg?v=1789273285",
-    "created": "2026-09-13",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Dk. Purple",
-      "available": false
-     }
-    ],
-    "code": "TY378A",
-    "date": "2026-09-13"
-   },
-   {
     "id": "nep-8774891372727",
     "title": "Mock Neck Shirt - Bright Jersey",
     "price_yen": "¥18,700",
@@ -11097,23 +11063,6 @@
      }
     ],
     "code": "TY217B",
-    "date": "2026-09-13"
-   },
-   {
-    "id": "nep-8774889996471",
-    "title": "Frisco Vest - Heavy Twill",
-    "price_yen": "¥28,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/frisco-vest-heavy-twill",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY217_A-Purple_1.jpg?v=1789273798",
-    "created": "2026-09-13",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": false
-     }
-    ],
-    "code": "TY217A",
     "date": "2026-09-13"
    },
    {
@@ -16410,11 +16359,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/award-jacket-wool-melton-zebra",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY164_Black_1_b84cd710-4476-46ff-90d0-e4569a07045e.jpg?v=1794962670",
     "created": "2026-11-17",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY164",
@@ -16644,27 +16593,6 @@
   ],
   "STUDIOUS": [
    {
-    "id": "stu-g116623022135",
-    "title": "別注 Track Crew Neck Shirt - Cotton Sweat",
-    "price_yen": "¥27,500",
-    "url": "https://studious.co.jp/shop/g/g116623022135/",
-    "img": "https://studious.co.jp/img/goods/S/116623022135_e6ac4d5b04ed4a29b84963437e9ef16e.jpg",
-    "created": "",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "",
-      "available": null
-     },
-     {
-      "name": "",
-      "available": null
-     }
-    ],
-    "code": "TY1596",
-    "date": "2026-12-05"
-   },
-   {
     "id": "stu-g116640031041",
     "title": "別注 H.D. Track Pant - C/PE Velour",
     "price_yen": "¥31,900",
@@ -16704,6 +16632,27 @@
      }
     ],
     "code": "TY1594",
+    "date": "2026-12-05"
+   },
+   {
+    "id": "stu-g116623022135",
+    "title": "別注 Track Crew Neck Shirt - Cotton Sweat",
+    "price_yen": "¥27,500",
+    "url": "https://studious.co.jp/shop/g/g116623022135/",
+    "img": "https://studious.co.jp/img/goods/S/116623022135_e6ac4d5b04ed4a29b84963437e9ef16e.jpg",
+    "created": "",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "",
+      "available": null
+     },
+     {
+      "name": "",
+      "available": null
+     }
+    ],
+    "code": "TY1596",
     "date": "2026-12-05"
    },
    {
@@ -18658,15 +18607,15 @@
     "url": "https://mix.tokyo/products/7857131217",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857131217-010_MAIN.jpg?v=1796641548",
     "created": "2026-11-13",
-    "soldout": true,
+    "soldout": false,
     "colors": [
      {
       "name": "ブラック",
-      "available": false
+      "available": true
      },
      {
       "name": "オートミール",
-      "available": false
+      "available": true
      }
     ],
     "code": "",
