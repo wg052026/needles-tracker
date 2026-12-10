@@ -6675,6 +6675,14 @@
   "mix-10467268722753": {
    "first": "2026-11-26",
    "title": "NEEDLES（ニードルズ） B'2nd EXCLUSIVE 別注H.D. Sweat Pant - Bright Jersey"
+  },
+  "mix-10516559986753": {
+   "first": "2026-12-08",
+   "title": "Needles/ニードルズ　別注Track Jacket - Poly Smooth"
+  },
+  "mix-10516558315585": {
+   "first": "2026-12-08",
+   "title": "Needles/ニードルズ　別注Track Crew Neck Shirt - Poly Smooth"
   }
  },
  "_snapshots": {
@@ -7417,11 +7425,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/deconstructed-h-d-sweat-pant-5",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY377_D-Black_1.jpg?v=1789878256",
     "created": "2026-09-19",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY377D",
@@ -11905,11 +11913,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/papillon-western-tip-belt-lthr",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/PU035A-0.jpg?v=1733881170",
     "created": "2026-07-14",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Brown",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY033A",
@@ -18563,6 +18571,48 @@
   ],
   "MIX.TOKYO": [
    {
+    "id": "mix-10516559986753",
+    "title": "Needles/ニードルズ　別注Track Jacket - Poly Smooth",
+    "price_yen": "¥26,000",
+    "url": "https://mix.tokyo/products/7817152237",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152237-010_MAIN.jpg?v=1796862440",
+    "created": "2026-12-08",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     },
+     {
+      "name": "チャコール",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-12-08"
+   },
+   {
+    "id": "mix-10516558315585",
+    "title": "Needles/ニードルズ　別注Track Crew Neck Shirt - Poly Smooth",
+    "price_yen": "¥20,000",
+    "url": "https://mix.tokyo/products/7817130224",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130224-010_MAIN.jpg?v=1796862441",
+    "created": "2026-12-08",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     },
+     {
+      "name": "チャコール",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-12-08"
+   },
+   {
     "id": "mix-10467268722753",
     "title": "NEEDLES（ニードルズ） B'2nd EXCLUSIVE 別注H.D. Sweat Pant - Bright Jersey",
     "price_yen": "¥21,000",
@@ -18611,7 +18661,7 @@
     "colors": [
      {
       "name": "ブラック",
-      "available": true
+      "available": false
      },
      {
       "name": "オートミール",
