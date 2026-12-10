@@ -5287,6 +5287,30 @@
   "nep-16031046172855": {
    "first": "2026-12-04",
    "title": "H.D. Track Pant - Hand Dye Diamond Sweat"
+  },
+  "nep-16045694124215": {
+   "first": "2026-12-08",
+   "title": "Zipped Cardigan - Knit Pile"
+  },
+  "nep-16045694451895": {
+   "first": "2026-12-08",
+   "title": "Zipped Cardigan - Knit Pile"
+  },
+  "nep-16045695107255": {
+   "first": "2026-12-08",
+   "title": "H.D. Pant - Knit Pile"
+  },
+  "nep-16045694779575": {
+   "first": "2026-12-08",
+   "title": "H.D. Pant - Knit Pile"
+  },
+  "nep-16045695697079": {
+   "first": "2026-12-08",
+   "title": "S.L Pencil Skirt - Knit Pile"
+  },
+  "nep-16045695434935": {
+   "first": "2026-12-08",
+   "title": "S.L Pencil Skirt - Knit Pile"
   }
  },
  "STUDIOUS": {
@@ -7419,23 +7443,6 @@
     "date": "2026-10-19"
    },
    {
-    "id": "nep-8792631804087",
-    "title": "Deconstructed H.D. Sweat Pant",
-    "price_yen": "¥46,200",
-    "url": "https://onlinestore.nepenthes.co.jp/products/deconstructed-h-d-sweat-pant-5",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY377_D-Black_1.jpg?v=1789878256",
-    "created": "2026-09-19",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY377D",
-    "date": "2026-09-19"
-   },
-   {
     "id": "nep-8825499648183",
     "title": "Deconstructed Sweat Shirt",
     "price_yen": "¥39,600",
@@ -7485,23 +7492,6 @@
     ],
     "code": "TY398E",
     "date": "2026-09-26"
-   },
-   {
-    "id": "nep-8760530043063",
-    "title": "H.D. Track Pant - Poly Smooth",
-    "price_yen": "¥23,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant-poly-smooth-36",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY355A-0.jpg?v=1789023071",
-    "created": "2026-09-09",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Navy",
-      "available": true
-     }
-    ],
-    "code": "TY355A",
-    "date": "2026-09-09"
    },
    {
     "id": "nep-8738190000311",
@@ -7963,23 +7953,6 @@
     "date": "2026-07-08"
    },
    {
-    "id": "nep-8687352021175",
-    "title": "〈NEEDLES〉x〈FILA〉Ventisei Track Jacket",
-    "price_yen": "¥28,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/ventisei-track-jacket-2",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY532_C-Black_0.jpg?v=1785114726",
-    "created": "2026-07-27",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY532C",
-    "date": "2026-07-27"
-   },
-   {
     "id": "nep-8664293540023",
     "title": "L/S Crew Neck Tee - Poly Jersey",
     "price_yen": "¥13,200",
@@ -7995,23 +7968,6 @@
     ],
     "code": "TY401C",
     "date": "2026-07-14"
-   },
-   {
-    "id": "nep-8687351890103",
-    "title": "〈NEEDLES〉x〈FILA〉Ventisei Track Jacket",
-    "price_yen": "¥28,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/ventisei-track-jacket",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY532_A-Blue_0.jpg?v=1785114644",
-    "created": "2026-07-27",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Blue",
-      "available": true
-     }
-    ],
-    "code": "TY532A",
-    "date": "2026-07-27"
    },
    {
     "id": "nep-8654463271095",
@@ -8133,23 +8089,6 @@
     "date": "2024-12-11"
    },
    {
-    "id": "nep-8687352217783",
-    "title": "〈NEEDLES〉x〈FILA〉Ventisei Track Pant",
-    "price_yen": "¥23,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/ventisei-track-pant-2",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY533_C-Black_0.jpg?v=1785114969",
-    "created": "2026-07-27",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY533C",
-    "date": "2026-07-27"
-   },
-   {
     "id": "nep-8672551305399",
     "title": "Track Pant - Poly Jacquard",
     "price_yen": "¥23,100",
@@ -8250,23 +8189,6 @@
     ],
     "code": "RW2005E",
     "date": "2025-06-26"
-   },
-   {
-    "id": "nep-8666554663095",
-    "title": "Rib Socks - Shetland Wool",
-    "price_yen": "¥4,180",
-    "url": "https://onlinestore.nepenthes.co.jp/products/rib-socks-shetland-wool-3",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY067_D-Black_1.jpg?v=1784172139",
-    "created": "2026-07-15",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY067D",
-    "date": "2026-07-15"
    },
    {
     "id": "nep-8490242375863",
@@ -8657,23 +8579,6 @@
      }
     ],
     "code": "TY493B",
-    "date": "2026-07-15"
-   },
-   {
-    "id": "nep-8666554499255",
-    "title": "Rib Socks - Shetland Wool",
-    "price_yen": "¥4,180",
-    "url": "https://onlinestore.nepenthes.co.jp/products/rib-socks-shetland-wool",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY067_A-Umber_1.jpg?v=1784172085",
-    "created": "2026-07-15",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Umber",
-      "available": true
-     }
-    ],
-    "code": "TY067A",
     "date": "2026-07-15"
    },
    {
@@ -11907,23 +11812,6 @@
     "date": "2026-07-14"
    },
    {
-    "id": "nep-8664240488631",
-    "title": "Papillon Western Tip Belt - Leather",
-    "price_yen": "¥20,900",
-    "url": "https://onlinestore.nepenthes.co.jp/products/papillon-western-tip-belt-lthr",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/PU035A-0.jpg?v=1733881170",
-    "created": "2026-07-14",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Brown",
-      "available": false
-     }
-    ],
-    "code": "TY033A",
-    "date": "2026-07-14"
-   },
-   {
     "id": "nep-8664239964343",
     "title": "Papillon Square Buckle Belt - Lthr.",
     "price_yen": "¥17,600",
@@ -14304,23 +14192,6 @@
     "date": "2026-07-14"
    },
    {
-    "id": "nep-8664269914295",
-    "title": "Field Short - Cotton Ripstop",
-    "price_yen": "¥28,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/field-short-cotton-ripstop-4",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX159B-0.jpg?v=1772948139",
-    "created": "2026-07-14",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY206B",
-    "date": "2026-07-14"
-   },
-   {
     "id": "nep-8664269390007",
     "title": "Field Pant - Cotton Ripstop",
     "price_yen": "¥29,700",
@@ -16361,23 +16232,6 @@
     "date": "2026-11-17"
    },
    {
-    "id": "nep-15968593608887",
-    "title": "Award Jacket - Wool Melton / Zebra",
-    "price_yen": "¥165,000",
-    "url": "https://onlinestore.nepenthes.co.jp/products/award-jacket-wool-melton-zebra",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY164_Black_1_b84cd710-4476-46ff-90d0-e4569a07045e.jpg?v=1794962670",
-    "created": "2026-11-17",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY164",
-    "date": "2026-11-17"
-   },
-   {
     "id": "nep-15988000522423",
     "title": "Paisley Studs Belt - Suede Lthr.",
     "price_yen": "¥27,500",
@@ -16597,6 +16451,108 @@
     ],
     "code": "TY2112",
     "date": "2026-12-04"
+   },
+   {
+    "id": "nep-16045694124215",
+    "title": "Zipped Cardigan - Knit Pile",
+    "price_yen": "¥36,300",
+    "url": "https://onlinestore.nepenthes.co.jp/products/zipped-cardigan-knit-pile",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8918-00.jpg?v=1796784449",
+    "created": "2026-12-08",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Beige",
+      "available": true
+     }
+    ],
+    "code": "TY1497A",
+    "date": "2026-12-08"
+   },
+   {
+    "id": "nep-16045694451895",
+    "title": "Zipped Cardigan - Knit Pile",
+    "price_yen": "¥36,300",
+    "url": "https://onlinestore.nepenthes.co.jp/products/zipped-cardigan-knit-pile-1",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8922-00.jpg?v=1796784427",
+    "created": "2026-12-08",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Olive",
+      "available": true
+     }
+    ],
+    "code": "TY1497B",
+    "date": "2026-12-08"
+   },
+   {
+    "id": "nep-16045695107255",
+    "title": "H.D. Pant - Knit Pile",
+    "price_yen": "¥39,600",
+    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-pant-knit-pile-1",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8909-00.jpg?v=1796784023",
+    "created": "2026-12-08",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Olive",
+      "available": true
+     }
+    ],
+    "code": "TY1498B",
+    "date": "2026-12-08"
+   },
+   {
+    "id": "nep-16045694779575",
+    "title": "H.D. Pant - Knit Pile",
+    "price_yen": "¥39,600",
+    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-pant-knit-pile",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8913-00.jpg?v=1796784042",
+    "created": "2026-12-08",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Beige",
+      "available": true
+     }
+    ],
+    "code": "TY1498A",
+    "date": "2026-12-08"
+   },
+   {
+    "id": "nep-16045695697079",
+    "title": "S.L Pencil Skirt - Knit Pile",
+    "price_yen": "¥23,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/s-l-pencil-skirt-knit-pile-1",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8901-00.jpg?v=1796783983",
+    "created": "2026-12-08",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Olive",
+      "available": true
+     }
+    ],
+    "code": "TY1499B",
+    "date": "2026-12-08"
+   },
+   {
+    "id": "nep-16045695434935",
+    "title": "S.L Pencil Skirt - Knit Pile",
+    "price_yen": "¥23,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/s-l-pencil-skirt-knit-pile",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8898-00.jpg?v=1796784004",
+    "created": "2026-12-08",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Beige",
+      "available": true
+     }
+    ],
+    "code": "TY1499A",
+    "date": "2026-12-08"
    }
   ],
   "STUDIOUS": [
@@ -18575,7 +18531,7 @@
     "title": "Needles/ニードルズ　別注Track Jacket - Poly Smooth",
     "price_yen": "¥26,000",
     "url": "https://mix.tokyo/products/7817152237",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152237-010_MAIN.jpg?v=1796862440",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152237-010_MAIN.jpg?v=1796929439",
     "created": "2026-12-08",
     "soldout": false,
     "colors": [
@@ -18596,7 +18552,7 @@
     "title": "Needles/ニードルズ　別注Track Crew Neck Shirt - Poly Smooth",
     "price_yen": "¥20,000",
     "url": "https://mix.tokyo/products/7817130224",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130224-010_MAIN.jpg?v=1796862441",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130224-010_MAIN.jpg?v=1796929423",
     "created": "2026-12-08",
     "soldout": false,
     "colors": [
@@ -18661,7 +18617,7 @@
     "colors": [
      {
       "name": "ブラック",
-      "available": false
+      "available": true
      },
      {
       "name": "オートミール",
@@ -18905,11 +18861,11 @@
     "url": "https://mix.tokyo/products/7846241217",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7846241217-386_MAIN.jpg?v=1793098947",
     "created": "2026-10-23",
-    "soldout": true,
+    "soldout": false,
     "colors": [
      {
       "name": "キャメル",
-      "available": false
+      "available": true
      }
     ],
     "code": "",
@@ -19047,19 +19003,19 @@
     "url": "https://mix.tokyo/products/7816214201",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7816214201-010_MAIN.jpg?v=1791975744",
     "created": "2026-10-13",
-    "soldout": true,
+    "soldout": false,
     "colors": [
      {
       "name": "ブラック",
-      "available": false
+      "available": true
      },
      {
       "name": "パープル",
-      "available": false
+      "available": true
      },
      {
       "name": "ネイビー",
-      "available": false
+      "available": true
      }
     ],
     "code": "",
@@ -19933,85 +19889,6 @@
     ],
     "code": "",
     "date": "2026-07-14"
-   },
-   {
-    "id": "mix-7952070836289",
-    "title": "NEEDLES（ニードルズ） 【B'2nd EXCLUSIVE】TRACK JACKET - POLY SMOOTH",
-    "price_yen": "¥26,000",
-    "url": "https://mix.tokyo/products/7856255222",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7856255222-120_MAIN.jpg?v=1788519842",
-    "created": "2026-07-03",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "ブラック",
-      "available": false
-     },
-     {
-      "name": "ライトブラウン",
-      "available": false
-     },
-     {
-      "name": "ブルー",
-      "available": true
-     },
-     {
-      "name": "ネイビー",
-      "available": false
-     }
-    ],
-    "code": "",
-    "date": "2026-07-03"
-   },
-   {
-    "id": "mix-7952070377537",
-    "title": "NEEDLES（ニードルズ） 【B'2nd EXCLUSIVE】H.D.TRACK PANT - POLY SMOOTH",
-    "price_yen": "¥21,000",
-    "url": "https://mix.tokyo/products/7856210237",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7856210237-010_MAIN.jpg?v=1790247855",
-    "created": "2026-07-03",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "ブラック",
-      "available": true
-     },
-     {
-      "name": "ライトブラウン",
-      "available": true
-     },
-     {
-      "name": "ブルー",
-      "available": true
-     },
-     {
-      "name": "ネイビー",
-      "available": true
-     }
-    ],
-    "code": "",
-    "date": "2026-07-03"
-   },
-   {
-    "id": "mix-7901885268033",
-    "title": "NEEDLES/ニードルズ/BUTTERFLY S/S ONE-UP SHIRT",
-    "price_yen": "¥27,000",
-    "url": "https://mix.tokyo/products/7846223201",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7846223201-030_MAIN.jpg?v=1784746951",
-    "created": "2026-05-14",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "ブラック",
-      "available": true
-     },
-     {
-      "name": "ホワイト",
-      "available": true
-     }
-    ],
-    "code": "",
-    "date": "2026-05-14"
    }
   ]
  }
