@@ -6009,6 +6009,10 @@
   "stu-g116658008045": {
    "first": "2026-12-05",
    "title": "別注 Track Jacket - C/PE Velour"
+  },
+  "stu-g116640034153": {
+   "first": "2026-12-11",
+   "title": "別注 H.D. Track Pant - Poly Smooth"
   }
  },
  "MIX.TOKYO": {
@@ -6707,6 +6711,18 @@
   "mix-10516558315585": {
    "first": "2026-12-08",
    "title": "Needles/ニードルズ　別注Track Crew Neck Shirt - Poly Smooth"
+  },
+  "mix-10527349276737": {
+   "first": "2026-12-10",
+   "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】ZIPPED TRACK HOODY - SYNTHETIC LEATHER"
+  },
+  "mix-10511494283329": {
+   "first": "2026-12-07",
+   "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - SYNTHETIC LEATHER"
+  },
+  "mix-10511491334209": {
+   "first": "2026-12-07",
+   "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】TRACK PANT - SYNTHETIC LEATHER"
   }
  },
  "_snapshots": {
@@ -16557,11 +16573,40 @@
   ],
   "STUDIOUS": [
    {
+    "id": "stu-g116640034153",
+    "title": "別注 H.D. Track Pant - Poly Smooth",
+    "price_yen": "¥23,100",
+    "url": "https://studious.co.jp/shop/g/g116640034153/",
+    "img": "https://studious.co.jp/img/goods/S/116640034153_894d879bafc448019d76053874881dde.jpg",
+    "created": "",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "",
+      "available": null
+     },
+     {
+      "name": "",
+      "available": null
+     },
+     {
+      "name": "",
+      "available": null
+     },
+     {
+      "name": "",
+      "available": null
+     }
+    ],
+    "code": "TY1593",
+    "date": "2026-12-11"
+   },
+   {
     "id": "stu-g116640031041",
     "title": "別注 H.D. Track Pant - C/PE Velour",
     "price_yen": "¥31,900",
     "url": "https://studious.co.jp/shop/g/g116640031041/",
-    "img": "https://studious.co.jp/img/goods/S/116640031041_3c08cc610e9f4fe186692fb60ffe0130.jpg",
+    "img": "https://studious.co.jp/img/goods/S/116640031041_80d57aa0cfd74370bd1302e4e4ab9dce.jpg",
     "created": "",
     "soldout": false,
     "colors": [
@@ -16582,7 +16627,7 @@
     "title": "別注 Track Jacket - C/PE Velour",
     "price_yen": "¥34,100",
     "url": "https://studious.co.jp/shop/g/g116658008045/",
-    "img": "https://studious.co.jp/img/goods/S/116658008045_080bec8be74645b28e3cc6824032b481.jpg",
+    "img": "https://studious.co.jp/img/goods/S/116658008045_e9305ba1ed8d4fa18cb8a8017a768e10.jpg",
     "created": "",
     "soldout": false,
     "colors": [
@@ -16603,7 +16648,7 @@
     "title": "別注 Track Crew Neck Shirt - Cotton Sweat",
     "price_yen": "¥27,500",
     "url": "https://studious.co.jp/shop/g/g116623022135/",
-    "img": "https://studious.co.jp/img/goods/S/116623022135_e6ac4d5b04ed4a29b84963437e9ef16e.jpg",
+    "img": "https://studious.co.jp/img/goods/S/116623022135_312dafc4ceb64f53bcee5dba9a2934c2.jpg",
     "created": "",
     "soldout": false,
     "colors": [
@@ -17374,52 +17419,6 @@
     "date": "2026-09-24"
    },
    {
-    "id": "stu-g116681003160",
-    "title": "Watch Cap - Shetland Wool",
-    "price_yen": "¥11,000",
-    "url": "https://studious.co.jp/shop/g/g116681003160/",
-    "img": "https://studious.co.jp/img/goods/S/116681003160_0fe738d5788443739c49487280bd1c66.jpg",
-    "created": "",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "",
-      "available": null
-     },
-     {
-      "name": "",
-      "available": null
-     },
-     {
-      "name": "",
-      "available": null
-     },
-     {
-      "name": "",
-      "available": null
-     }
-    ],
-    "code": "TY062",
-    "date": "2026-08-27"
-   },
-   {
-    "id": "stu-g116681004160",
-    "title": "Convertible Grove - Shetland Wool",
-    "price_yen": "¥7,700",
-    "url": "https://studious.co.jp/shop/g/g116681004160/",
-    "img": "https://studious.co.jp/img/goods/S/116681004160_0fcf0e7d68a149db9994699c0bc5af5a.jpg",
-    "created": "",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "",
-      "available": null
-     }
-    ],
-    "code": "TY068D",
-    "date": "2026-08-05"
-   },
-   {
     "id": "stu-g116550131304",
     "title": "Needles x FILA Ventisei Track Jacket",
     "price_yen": "¥28,600",
@@ -17469,6 +17468,52 @@
     ],
     "code": "",
     "date": "2026-07-17"
+   },
+   {
+    "id": "stu-g116681003160",
+    "title": "Watch Cap - Shetland Wool",
+    "price_yen": "¥11,000",
+    "url": "https://studious.co.jp/shop/g/g116681003160/",
+    "img": "https://studious.co.jp/img/goods/S/116681003160_0fe738d5788443739c49487280bd1c66.jpg",
+    "created": "",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "",
+      "available": null
+     },
+     {
+      "name": "",
+      "available": null
+     },
+     {
+      "name": "",
+      "available": null
+     },
+     {
+      "name": "",
+      "available": null
+     }
+    ],
+    "code": "TY062",
+    "date": "2026-08-27"
+   },
+   {
+    "id": "stu-g116681004160",
+    "title": "Convertible Grove - Shetland Wool",
+    "price_yen": "¥7,700",
+    "url": "https://studious.co.jp/shop/g/g116681004160/",
+    "img": "https://studious.co.jp/img/goods/S/116681004160_0fcf0e7d68a149db9994699c0bc5af5a.jpg",
+    "created": "",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "",
+      "available": null
+     }
+    ],
+    "code": "TY068D",
+    "date": "2026-08-05"
    },
    {
     "id": "stu-g116322192035",
@@ -18468,76 +18513,80 @@
     ],
     "code": "QV1552",
     "date": "2026-06-03"
-   },
-   {
-    "id": "stu-g115253107164",
-    "title": "別注 Raglan Jacket",
-    "price_yen": "¥37,400",
-    "url": "https://studious.co.jp/shop/g/g115253107164/",
-    "img": "https://studious.co.jp/img/goods/S/115253107164_69176c35bc114872834f4c38350ab8fd.jpg",
-    "created": "",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "",
-      "available": null
-     }
-    ],
-    "code": "",
-    "date": "2026-06-03"
-   },
-   {
-    "id": "stu-g114523004204",
-    "title": "2-Tone Crew Neck Sweat Shirt - Cotton French Terry",
-    "price_yen": "¥37,400",
-    "url": "https://studious.co.jp/shop/g/g114523004204/",
-    "img": "https://studious.co.jp/img/goods/S/114523004204_f84fc25026f54ebab95e159363ffaf9e.jpg",
-    "created": "",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "",
-      "available": null
-     }
-    ],
-    "code": "PU292",
-    "date": "2026-06-03"
-   },
-   {
-    "id": "stu-g114540005164",
-    "title": "2-Tone String Sweat Pant - Cotton French Terry",
-    "price_yen": "¥34,100",
-    "url": "https://studious.co.jp/shop/g/g114540005164/",
-    "img": "https://studious.co.jp/img/goods/S/114540005164_0949af786b7c42bfba82bead005273cc.jpg",
-    "created": "",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "",
-      "available": null
-     },
-     {
-      "name": "",
-      "available": null
-     }
-    ],
-    "code": "PU293",
-    "date": "2026-06-03"
    }
   ],
   "MIX.TOKYO": [
+   {
+    "id": "mix-10527349276737",
+    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】ZIPPED TRACK HOODY - SYNTHETIC LEATHER",
+    "price_yen": "¥49,000",
+    "url": "https://mix.tokyo/products/7847152258",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847152258-010_MAIN.jpg?v=1796902281",
+    "created": "2026-12-10",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-12-10"
+   },
+   {
+    "id": "mix-10511494283329",
+    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - SYNTHETIC LEATHER",
+    "price_yen": "¥43,000",
+    "url": "https://mix.tokyo/products/7847110272",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847110272-010_MAIN.jpg?v=1796900715",
+    "created": "2026-12-07",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-12-07"
+   },
+   {
+    "id": "mix-10511491334209",
+    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】TRACK PANT - SYNTHETIC LEATHER",
+    "price_yen": "¥39,000",
+    "url": "https://mix.tokyo/products/7847110271",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847110271-010_MAIN.jpg?v=1796900706",
+    "created": "2026-12-07",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-12-07"
+   },
    {
     "id": "mix-10516559986753",
     "title": "Needles/ニードルズ　別注Track Jacket - Poly Smooth",
     "price_yen": "¥26,000",
     "url": "https://mix.tokyo/products/7817152237",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152237-010_MAIN.jpg?v=1796929439",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152237-110_MAIN.jpg?v=1796987135",
     "created": "2026-12-08",
     "soldout": false,
     "colors": [
      {
       "name": "ブラック",
       "available": true
+     },
+     {
+      "name": "ブラウン",
+      "available": false
+     },
+     {
+      "name": "ブルー",
+      "available": false
      },
      {
       "name": "チャコール",
@@ -18552,13 +18601,21 @@
     "title": "Needles/ニードルズ　別注Track Crew Neck Shirt - Poly Smooth",
     "price_yen": "¥20,000",
     "url": "https://mix.tokyo/products/7817130224",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130224-010_MAIN.jpg?v=1796929423",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130224-010_MAIN.jpg?v=1796987137",
     "created": "2026-12-08",
     "soldout": false,
     "colors": [
      {
       "name": "ブラック",
       "available": true
+     },
+     {
+      "name": "ブラウン",
+      "available": false
+     },
+     {
+      "name": "ブルー",
+      "available": false
      },
      {
       "name": "チャコール",
