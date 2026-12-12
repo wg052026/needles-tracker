@@ -7748,23 +7748,6 @@
     "date": "2026-08-28"
    },
    {
-    "id": "nep-8732053799095",
-    "title": "H.D. Sweat Pant - Bright Jersey",
-    "price_yen": "¥23,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-sweat-pant-bright-jersey-12",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY369_C-Black_1.jpg?v=1787722981",
-    "created": "2026-08-25",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY369C",
-    "date": "2026-08-25"
-   },
-   {
     "id": "nep-8664284922039",
     "title": "H.D. Jean - 12oz Denim",
     "price_yen": "¥31,900",
@@ -10984,11 +10967,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/frisco-vest-heavy-twill-1",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY217_B-Black_1.jpg?v=1789273754",
     "created": "2026-09-13",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY217B",
@@ -13993,31 +13976,14 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/chore-coat-kasuri-jacquard-1",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY187_B-Bordeaux_1.jpg?v=1784172318",
     "created": "2026-07-15",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Bordeaux",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY187B",
-    "date": "2026-07-15"
-   },
-   {
-    "id": "nep-8666555941047",
-    "title": "Chore Coat - Kasuri Jacquard",
-    "price_yen": "¥63,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/chore-coat-kasuri-jacquard",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY187_A-Navy_1.jpg?v=1784172301",
-    "created": "2026-07-15",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Navy",
-      "available": true
-     }
-    ],
-    "code": "TY187A",
     "date": "2026-07-15"
    },
    {
@@ -18572,7 +18538,7 @@
     "title": "Needles/ニードルズ　別注Track Jacket - Poly Smooth",
     "price_yen": "¥26,000",
     "url": "https://mix.tokyo/products/7817152237",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152237-110_MAIN.jpg?v=1796987135",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152237-110_MAIN.jpg?v=1797015790",
     "created": "2026-12-08",
     "soldout": false,
     "colors": [
@@ -18601,7 +18567,7 @@
     "title": "Needles/ニードルズ　別注Track Crew Neck Shirt - Poly Smooth",
     "price_yen": "¥20,000",
     "url": "https://mix.tokyo/products/7817130224",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130224-010_MAIN.jpg?v=1796987137",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130224-010_MAIN.jpg?v=1797015783",
     "created": "2026-12-08",
     "soldout": false,
     "colors": [
@@ -19169,7 +19135,7 @@
     "colors": [
      {
       "name": "ブラック",
-      "available": true
+      "available": false
      },
      {
       "name": "パープル",
