@@ -8961,11 +8961,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/neck-warmer-shetland-wool-3",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY065_D-Black_1.jpg?v=1785647469",
     "created": "2026-08-01",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY065D",
@@ -12769,11 +12769,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/western-leisure-jkt-poly-d-cloth-1",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY257_B-Navy_1.jpg?v=1789273582",
     "created": "2026-09-13",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Navy",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY257B",
@@ -18538,7 +18538,7 @@
     "title": "Needles/ニードルズ　別注Track Jacket - Poly Smooth",
     "price_yen": "¥26,000",
     "url": "https://mix.tokyo/products/7817152237",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152237-110_MAIN.jpg?v=1797015790",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152237-110_MAIN.jpg?v=1797102186",
     "created": "2026-12-08",
     "soldout": false,
     "colors": [
@@ -18567,7 +18567,7 @@
     "title": "Needles/ニードルズ　別注Track Crew Neck Shirt - Poly Smooth",
     "price_yen": "¥20,000",
     "url": "https://mix.tokyo/products/7817130224",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130224-010_MAIN.jpg?v=1797015783",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130224-010_MAIN.jpg?v=1797102185",
     "created": "2026-12-08",
     "soldout": false,
     "colors": [
@@ -19034,7 +19034,7 @@
      },
      {
       "name": "パープル",
-      "available": true
+      "available": false
      },
      {
       "name": "ネイビー",
