@@ -5311,6 +5311,14 @@
   "nep-16045695434935": {
    "first": "2026-12-08",
    "title": "S.L Pencil Skirt - Knit Pile"
+  },
+  "nep-8664233574583": {
+   "first": "2026-07-14",
+   "title": "Ring - Gold Plate"
+  },
+  "nep-8664233443511": {
+   "first": "2026-07-14",
+   "title": "Ring - Gold Plate"
   }
  },
  "STUDIOUS": {
@@ -8938,40 +8946,6 @@
     "date": "2026-08-27"
    },
    {
-    "id": "nep-8711706771639",
-    "title": "Piping Cowboy Jacket - Poly Double Cloth",
-    "price_yen": "¥39,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/piping-cowboy-jacket-poly-d-cloth-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY258_A-Purple_1.jpg?v=1786768748",
-    "created": "2026-08-14",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": true
-     }
-    ],
-    "code": "TY258A",
-    "date": "2026-08-14"
-   },
-   {
-    "id": "nep-8693330116791",
-    "title": "Neck Warmer - Shetland Wool",
-    "price_yen": "¥8,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/neck-warmer-shetland-wool-3",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY065_D-Black_1.jpg?v=1785647469",
-    "created": "2026-08-01",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY065D",
-    "date": "2026-08-01"
-   },
-   {
     "id": "nep-8687352119479",
     "title": "〈NEEDLES〉x〈FILA〉Ventisei Track Pant",
     "price_yen": "¥23,100",
@@ -10281,6 +10255,23 @@
     "date": "2026-08-25"
    },
    {
+    "id": "nep-8732034105527",
+    "title": "Fur Jacket - Multi Color Block",
+    "price_yen": "¥143,000",
+    "url": "https://onlinestore.nepenthes.co.jp/products/fur-jacket-multi-color-block",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY181_Multi_1.jpg?v=1787722348",
+    "created": "2026-08-25",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Multi",
+      "available": true
+     }
+    ],
+    "code": "TY181",
+    "date": "2026-08-25"
+   },
+   {
     "id": "nep-8711705854135",
     "title": "Loose B.B. Jacket - Sulfur Dye Duck",
     "price_yen": "¥91,300",
@@ -10958,23 +10949,6 @@
      }
     ],
     "code": "TY251B",
-    "date": "2026-09-13"
-   },
-   {
-    "id": "nep-8774890094775",
-    "title": "Frisco Vest - Heavy Twill",
-    "price_yen": "¥28,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/frisco-vest-heavy-twill-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY217_B-Black_1.jpg?v=1789273754",
-    "created": "2026-09-13",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY217B",
     "date": "2026-09-13"
    },
    {
@@ -12763,23 +12737,6 @@
     "date": "2026-09-13"
    },
    {
-    "id": "nep-8774890881207",
-    "title": "Western Leisure Jacket - Poly Double Cloth",
-    "price_yen": "¥58,300",
-    "url": "https://onlinestore.nepenthes.co.jp/products/western-leisure-jkt-poly-d-cloth-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY257_B-Navy_1.jpg?v=1789273582",
-    "created": "2026-09-13",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Navy",
-      "available": false
-     }
-    ],
-    "code": "TY257B",
-    "date": "2026-09-13"
-   },
-   {
     "id": "nep-8774890553527",
     "title": "CB Gusset Sports Jacket - PE/W Gabardine",
     "price_yen": "¥51,700",
@@ -13970,23 +13927,6 @@
     "date": "2026-07-15"
    },
    {
-    "id": "nep-8666556006583",
-    "title": "Chore Coat - Kasuri Jacquard",
-    "price_yen": "¥63,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/chore-coat-kasuri-jacquard-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY187_B-Bordeaux_1.jpg?v=1784172318",
-    "created": "2026-07-15",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Bordeaux",
-      "available": false
-     }
-    ],
-    "code": "TY187B",
-    "date": "2026-07-15"
-   },
-   {
     "id": "nep-8666554171575",
     "title": "Tenugui Bandana - Kiriko",
     "price_yen": "¥3,520",
@@ -14480,23 +14420,6 @@
     "date": "2026-07-14"
    },
    {
-    "id": "nep-8664235868343",
-    "title": "Peace Ring / Large - 925 Silver",
-    "price_yen": "¥37,400",
-    "url": "https://onlinestore.nepenthes.co.jp/products/peace-ring-large-925-silver-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX025Silver.jpg?v=1784094638",
-    "created": "2026-07-14",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Silver",
-      "available": true
-     }
-    ],
-    "code": "TY024",
-    "date": "2026-07-14"
-   },
-   {
     "id": "nep-8664235606199",
     "title": "Peace Ring / Small - Gold Plate",
     "price_yen": "¥19,800",
@@ -14596,6 +14519,40 @@
      }
     ],
     "code": "TY003A",
+    "date": "2026-07-14"
+   },
+   {
+    "id": "nep-8664233574583",
+    "title": "Ring - Gold Plate",
+    "price_yen": "¥20,900",
+    "url": "https://onlinestore.nepenthes.co.jp/products/ring-gold-plate-32",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX002C-Papillon.jpg?v=1784098788",
+    "created": "2026-07-14",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Papillon",
+      "available": true
+     }
+    ],
+    "code": "TY002C",
+    "date": "2026-07-14"
+   },
+   {
+    "id": "nep-8664233443511",
+    "title": "Ring - Gold Plate",
+    "price_yen": "¥20,900",
+    "url": "https://onlinestore.nepenthes.co.jp/products/ring-gold-plate-31",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX002B-Smile.jpg?v=1784098822",
+    "created": "2026-07-14",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Smile",
+      "available": true
+     }
+    ],
+    "code": "TY002B",
     "date": "2026-07-14"
    },
    {
@@ -18538,7 +18495,7 @@
     "title": "Needles/ニードルズ　別注Track Jacket - Poly Smooth",
     "price_yen": "¥26,000",
     "url": "https://mix.tokyo/products/7817152237",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152237-110_MAIN.jpg?v=1797102186",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152237-110_MAIN.jpg?v=1797188555",
     "created": "2026-12-08",
     "soldout": false,
     "colors": [
@@ -18567,7 +18524,7 @@
     "title": "Needles/ニードルズ　別注Track Crew Neck Shirt - Poly Smooth",
     "price_yen": "¥20,000",
     "url": "https://mix.tokyo/products/7817130224",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130224-010_MAIN.jpg?v=1797102185",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817130224-010_MAIN.jpg?v=1797188556",
     "created": "2026-12-08",
     "soldout": false,
     "colors": [
