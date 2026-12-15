@@ -6940,23 +6940,6 @@
     "date": "2026-08-01"
    },
    {
-    "id": "nep-8760530665655",
-    "title": "H.D. Track Pant - Poly Smooth",
-    "price_yen": "¥23,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant-poly-smooth-38",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY355C-0.jpg?v=1789023021",
-    "created": "2026-09-09",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY355C",
-    "date": "2026-09-09"
-   },
-   {
     "id": "nep-15968599572663",
     "title": "〈NEEDLES〉x〈VANS〉Track Jacket - Poly Jacquard",
     "price_yen": "¥30,800",
@@ -7176,23 +7159,6 @@
     ],
     "code": "TY420A",
     "date": "2026-10-26"
-   },
-   {
-    "id": "nep-8738190164151",
-    "title": "Track Crew Neck Shirt - Poly Smooth",
-    "price_yen": "¥22,000",
-    "url": "https://onlinestore.nepenthes.co.jp/products/track-crew-neck-shirt-poly-smooth-28",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY350_B-Purple_1.jpg?v=1787985714",
-    "created": "2026-08-28",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": false
-     }
-    ],
-    "code": "TY350B",
-    "date": "2026-08-28"
    },
    {
     "id": "nep-8701055860919",
@@ -7518,23 +7484,6 @@
     "date": "2026-09-26"
    },
    {
-    "id": "nep-8738190000311",
-    "title": "Track Jacket - Poly Smooth",
-    "price_yen": "¥28,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/track-jacket-poly-smooth-38",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY349_A-Navy_1.jpg?v=1787986053",
-    "created": "2026-08-28",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Navy",
-      "available": false
-     }
-    ],
-    "code": "TY349A",
-    "date": "2026-08-28"
-   },
-   {
     "id": "nep-8735646384311",
     "title": "〈NEEDLES〉 x 〈BROOKS BROTHERS〉Mohair V Neck Sweater - Argyle",
     "price_yen": "¥49,500",
@@ -7788,23 +7737,6 @@
     ],
     "code": "TY236",
     "date": "2026-07-14"
-   },
-   {
-    "id": "nep-8855959240887",
-    "title": "Papillon Emb. Jean Jacket - 14W Corduroy",
-    "price_yen": "¥57,200",
-    "url": "https://onlinestore.nepenthes.co.jp/products/papillon-emb-jean-jacket-14w-cord-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY239_B-Black_1.jpg?v=1792394515",
-    "created": "2026-10-19",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY239B",
-    "date": "2026-10-19"
    },
    {
     "id": "nep-8738190196919",
@@ -8555,23 +8487,6 @@
     "date": "2022-03-11"
    },
    {
-    "id": "nep-8738190131383",
-    "title": "Track Crew Neck Shirt - Poly Smooth",
-    "price_yen": "¥22,000",
-    "url": "https://onlinestore.nepenthes.co.jp/products/track-crew-neck-shirt-poly-smooth-27",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY350_A-Navy_1.jpg?v=1787985771",
-    "created": "2026-08-28",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Navy",
-      "available": true
-     }
-    ],
-    "code": "TY350A",
-    "date": "2026-08-28"
-   },
-   {
     "id": "nep-8666573701303",
     "title": "Sensu",
     "price_yen": "¥20,900",
@@ -8876,23 +8791,6 @@
     ],
     "code": "TY376D",
     "date": "2026-10-05"
-   },
-   {
-    "id": "nep-8774891438263",
-    "title": "Mock Neck Shirt - Bright Jersey",
-    "price_yen": "¥18,700",
-    "url": "https://onlinestore.nepenthes.co.jp/products/mock-neck-shirt-bright-jersey-5",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY367_C-Black_1.jpg?v=1789273323",
-    "created": "2026-09-13",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY367C",
-    "date": "2026-09-13"
    },
    {
     "id": "nep-8760551080119",
@@ -10544,23 +10442,6 @@
     "date": "2026-07-14"
    },
    {
-    "id": "nep-8664241209527",
-    "title": "Peace Buckle Belt - Suede Leather",
-    "price_yen": "¥15,400",
-    "url": "https://onlinestore.nepenthes.co.jp/products/peace-buckle-belt-suede-lthr-11",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/NS035B-0.jpg?v=1690952291",
-    "created": "2026-07-14",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY034B",
-    "date": "2026-07-14"
-   },
-   {
     "id": "nep-8664240193719",
     "title": "Papillon Square Buckle Belt - Lthr.",
     "price_yen": "¥17,600",
@@ -10915,23 +10796,6 @@
      }
     ],
     "code": "TY378B",
-    "date": "2026-09-13"
-   },
-   {
-    "id": "nep-8774891372727",
-    "title": "Mock Neck Shirt - Bright Jersey",
-    "price_yen": "¥18,700",
-    "url": "https://onlinestore.nepenthes.co.jp/products/mock-neck-shirt-bright-jersey-3",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY367_A-Navy_1.jpg?v=1789273387",
-    "created": "2026-09-13",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Navy",
-      "available": true
-     }
-    ],
-    "code": "TY367A",
     "date": "2026-09-13"
    },
    {
@@ -12581,23 +12445,6 @@
      }
     ],
     "code": "TY287A",
-    "date": "2026-09-26"
-   },
-   {
-    "id": "nep-8806286033079",
-    "title": "Hooded Down Sur Coat - Waxed High Density",
-    "price_yen": "¥104,500",
-    "url": "https://onlinestore.nepenthes.co.jp/products/hooded-down-sur-coat-wax-high-den-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY168_B-Black_1.jpg?v=1790481821",
-    "created": "2026-09-26",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY168B",
     "date": "2026-09-26"
    },
    {
@@ -18576,11 +18423,11 @@
     "url": "https://mix.tokyo/products/7847110269",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847110269-033_MAIN.jpg?v=1795999338",
     "created": "2026-11-17",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "オフホワイト",
-      "available": true
+      "available": false
      }
     ],
     "code": "",
@@ -18597,7 +18444,7 @@
     "colors": [
      {
       "name": "ブラック",
-      "available": true
+      "available": false
      },
      {
       "name": "オートミール",
@@ -18807,7 +18654,7 @@
      },
      {
       "name": "グレー",
-      "available": true
+      "available": false
      }
     ],
     "code": "",
@@ -18983,11 +18830,11 @@
     "url": "https://mix.tokyo/products/7816214201",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7816214201-010_MAIN.jpg?v=1791975744",
     "created": "2026-10-13",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "ブラック",
-      "available": true
+      "available": false
      },
      {
       "name": "パープル",
@@ -18995,7 +18842,7 @@
      },
      {
       "name": "ネイビー",
-      "available": true
+      "available": false
      }
     ],
     "code": "",
