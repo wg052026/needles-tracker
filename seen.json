@@ -6731,6 +6731,14 @@
   "mix-10511491334209": {
    "first": "2026-12-07",
    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】TRACK PANT - SYNTHETIC LEATHER"
+  },
+  "mix-10527349014593": {
+   "first": "2026-12-10",
+   "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】TRACK JACKET - C/PE VELOUR"
+  },
+  "mix-10516559364161": {
+   "first": "2026-12-08",
+   "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - C/PE VELOUR"
   }
  },
  "_snapshots": {
@@ -7654,23 +7662,6 @@
     "date": "2026-10-05"
    },
    {
-    "id": "nep-8701056450743",
-    "title": "Zipped Hoody - Bright Jersey",
-    "price_yen": "¥26,400",
-    "url": "https://onlinestore.nepenthes.co.jp/products/zipped-hoody-bright-jersey-14",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY365_C-Black_1.jpg?v=1786167208",
-    "created": "2026-08-07",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY365C",
-    "date": "2026-08-07"
-   },
-   {
     "id": "nep-8825495355575",
     "title": "Lettered Jacket - Cowhide Leather",
     "price_yen": "¥253,000",
@@ -8094,23 +8085,6 @@
     ],
     "code": "TY348A",
     "date": "2026-07-17"
-   },
-   {
-    "id": "nep-8666554532023",
-    "title": "Rib Socks - Shetland Wool",
-    "price_yen": "¥4,180",
-    "url": "https://onlinestore.nepenthes.co.jp/products/rib-socks-shetland-wool-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY067_B-Twilight_1_7b082b62-dd80-4854-a7c5-9e7217a57e55.jpg?v=1785199467",
-    "created": "2026-07-15",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Twilight",
-      "available": false
-     }
-    ],
-    "code": "TY067B",
-    "date": "2026-07-15"
    },
    {
     "id": "nep-8157805281463",
@@ -8604,23 +8578,6 @@
     ],
     "code": "TY398B",
     "date": "2026-09-26"
-   },
-   {
-    "id": "nep-8760551243959",
-    "title": "Mohair Cardigan - Snowflake",
-    "price_yen": "¥34,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/mohair-cardigan-snowflake",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY414_Blue_1_7c728378-3745-4cc0-9ac6-b22e60561069.jpg?v=1789008102",
-    "created": "2026-09-09",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Blue",
-      "available": false
-     }
-    ],
-    "code": "TY414",
-    "date": "2026-09-09"
    },
    {
     "id": "nep-8732046819511",
@@ -9122,11 +9079,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/l-s-u-neck-tee-feather-tulle",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY381_A-Beige_1.jpg?v=1785649641",
     "created": "2026-08-01",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Beige",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY381A",
@@ -9615,11 +9572,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/l-s-u-neck-tee-feather-tulle-1",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY381_B-Navy_1_0c144c8c-ddb2-497f-930c-c6ab77625e41.jpg?v=1788401432",
     "created": "2026-08-01",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Navy",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY381B",
@@ -10244,11 +10201,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/balaclava-shetland-wool-3",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY063_D-Black_1.jpg?v=1785647324",
     "created": "2026-08-01",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY063D",
@@ -10363,11 +10320,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/l-s-mock-neck-tee-poly-jersey-23",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/QV359C-0.jpg?v=1737507333",
     "created": "2026-07-14",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY399C",
@@ -11717,23 +11674,6 @@
     "date": "2026-07-14"
    },
    {
-    "id": "nep-8664238489783",
-    "title": "Peace Buckle Narrow Bracelet - Leather",
-    "price_yen": "¥7,150",
-    "url": "https://onlinestore.nepenthes.co.jp/products/peace-buckle-narrow-bracelet-lthr",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/NS041A-0.jpg?v=1702432865",
-    "created": "2026-07-14",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Brown",
-      "available": true
-     }
-    ],
-    "code": "TY029A",
-    "date": "2026-07-14"
-   },
-   {
     "id": "nep-8664234950839",
     "title": "Pendant - Gold Plate",
     "price_yen": "¥20,900",
@@ -12650,23 +12590,6 @@
     ],
     "code": "TY117A",
     "date": "2026-09-12"
-   },
-   {
-    "id": "nep-8760526110903",
-    "title": "Pajama Pant - Python Velvet",
-    "price_yen": "¥42,900",
-    "url": "https://onlinestore.nepenthes.co.jp/products/pajama-pant-python-velvet",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY338_A-Purple_1.jpg?v=1789006552",
-    "created": "2026-09-09",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": false
-     }
-    ],
-    "code": "TY338A",
-    "date": "2026-09-09"
    },
    {
     "id": "nep-8760524800183",
@@ -15916,23 +15839,6 @@
     "date": "2026-11-02"
    },
    {
-    "id": "nep-15929595756727",
-    "title": "H.D. Track Pant",
-    "price_yen": "¥30,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8884-0.jpg?v=1793753843",
-    "created": "2026-11-04",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Polka Dot",
-      "available": false
-     }
-    ],
-    "code": "TY1492",
-    "date": "2026-11-04"
-   },
-   {
     "id": "nep-15929595920567",
     "title": "Mini Book Bag",
     "price_yen": "¥8,800",
@@ -18286,6 +18192,48 @@
    }
   ],
   "MIX.TOKYO": [
+   {
+    "id": "mix-10527349014593",
+    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】TRACK JACKET - C/PE VELOUR",
+    "price_yen": "¥31,000",
+    "url": "https://mix.tokyo/products/7847152261",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847152261-020_MAIN.jpg?v=1797332768",
+    "created": "2026-12-10",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "グレー",
+      "available": true
+     },
+     {
+      "name": "オフホワイト",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-12-10"
+   },
+   {
+    "id": "mix-10516559364161",
+    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - C/PE VELOUR",
+    "price_yen": "¥31,000",
+    "url": "https://mix.tokyo/products/7847110274",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847110274-020_MAIN.jpg?v=1797332764",
+    "created": "2026-12-08",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "グレー",
+      "available": true
+     },
+     {
+      "name": "オフホワイト",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-12-08"
+   },
    {
     "id": "mix-10527349276737",
     "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】ZIPPED TRACK HOODY - SYNTHETIC LEATHER",
