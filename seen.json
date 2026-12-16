@@ -7660,11 +7660,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/zipped-hoody-bright-jersey-14",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY365_C-Black_1.jpg?v=1786167208",
     "created": "2026-08-07",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY365C",
@@ -8102,11 +8102,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/rib-socks-shetland-wool-1",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY067_B-Twilight_1_7b082b62-dd80-4854-a7c5-9e7217a57e55.jpg?v=1785199467",
     "created": "2026-07-15",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Twilight",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY067B",
@@ -12658,11 +12658,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/pajama-pant-python-velvet",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY338_A-Purple_1.jpg?v=1789006552",
     "created": "2026-09-09",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Purple",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY338A",
@@ -15922,11 +15922,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8884-0.jpg?v=1793753843",
     "created": "2026-11-04",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Polka Dot",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY1492",
@@ -18291,7 +18291,7 @@
     "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】ZIPPED TRACK HOODY - SYNTHETIC LEATHER",
     "price_yen": "¥49,000",
     "url": "https://mix.tokyo/products/7847152258",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847152258-010_MAIN.jpg?v=1796902281",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847152258-010_MAIN.jpg?v=1797332769",
     "created": "2026-12-10",
     "soldout": false,
     "colors": [
@@ -18308,7 +18308,7 @@
     "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - SYNTHETIC LEATHER",
     "price_yen": "¥43,000",
     "url": "https://mix.tokyo/products/7847110272",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847110272-010_MAIN.jpg?v=1796900715",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847110272-010_MAIN.jpg?v=1797332769",
     "created": "2026-12-07",
     "soldout": false,
     "colors": [
@@ -18325,7 +18325,7 @@
     "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】TRACK PANT - SYNTHETIC LEATHER",
     "price_yen": "¥39,000",
     "url": "https://mix.tokyo/products/7847110271",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847110271-010_MAIN.jpg?v=1796900706",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847110271-010_MAIN.jpg?v=1797332777",
     "created": "2026-12-07",
     "soldout": false,
     "colors": [
