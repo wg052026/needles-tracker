@@ -8314,11 +8314,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/zipped-hoody-bright-jersey-12",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY365_A-Navy_1.jpg?v=1786167146",
     "created": "2026-08-07",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Navy",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY365A",
