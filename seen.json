@@ -16685,11 +16685,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/h-d-sweat-pant-bright-jersey-17",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY369_C-Black_1.jpg?v=1787722981",
     "created": "2026-12-16",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "UZ217C",
@@ -19262,7 +19262,7 @@
      },
      {
       "name": "グリーン",
-      "available": false
+      "available": true
      }
     ],
     "code": "",
