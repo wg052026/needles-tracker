@@ -10990,11 +10990,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/l-s-mock-neck-tee-poly-jersey-22",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/QV359B-0.jpg?v=1737507349",
     "created": "2026-07-14",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Dk. Purple",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY399B",
@@ -19568,7 +19568,7 @@
     "colors": [
      {
       "name": "ブラック",
-      "available": true
+      "available": false
      },
      {
       "name": "パープル",
