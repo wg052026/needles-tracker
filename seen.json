@@ -5743,6 +5743,14 @@
   "nep-16077990363319": {
    "first": "2026-12-16",
    "title": "Swedish Clog - Tassel / Smooth"
+  },
+  "nep-16092710240439": {
+   "first": "2026-12-19",
+   "title": "H.D. Buggy Jean - 12oz Denim"
+  },
+  "nep-16092710502583": {
+   "first": "2026-12-19",
+   "title": "H.D. Buggy Jean - 12oz Denim"
   }
  },
  "STUDIOUS": {
@@ -7482,23 +7490,6 @@
     "date": "2026-10-26"
    },
    {
-    "id": "nep-15902269014199",
-    "title": "〈NEEDLES〉x〈WOBURN WALK〉H.D. Track Pant - Poly Smooth",
-    "price_yen": "¥24,200",
-    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant-poly-smooth-39",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY552-1.jpg?v=1793175345",
-    "created": "2026-10-26",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY552",
-    "date": "2026-10-26"
-   },
-   {
     "id": "nep-8811527012535",
     "title": "〈NEEDLES〉x〈SUN SURF〉Hawaiian Shirt",
     "price_yen": "¥38,500",
@@ -7820,6 +7811,23 @@
     ],
     "code": "TY376B",
     "date": "2026-10-05"
+   },
+   {
+    "id": "nep-8760551473335",
+    "title": "Mohair Crew Neck Cardigan - Solid",
+    "price_yen": "¥34,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/mohair-crew-neck-cardigan-solid-1",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY415_B-BlueGrey_1.jpg?v=1789008258",
+    "created": "2026-09-09",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Blue Grey",
+      "available": true
+     }
+    ],
+    "code": "TY415B",
+    "date": "2026-09-09"
    },
    {
     "id": "nep-8806289539255",
@@ -8211,23 +8219,6 @@
     ],
     "code": "RW180A",
     "date": "2026-09-11"
-   },
-   {
-    "id": "nep-8490242670775",
-    "title": "Sleeveless Shirt - Bright Jersey",
-    "price_yen": "¥17,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/sleeveless-shirt-bright-jersey-5",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX426C-0.jpg?v=1772948551",
-    "created": "2026-03-08",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "SX426C",
-    "date": "2026-03-08"
    },
    {
     "id": "nep-8687352086711",
@@ -10100,23 +10091,6 @@
     "date": "2026-07-24"
    },
    {
-    "id": "nep-8685769425079",
-    "title": "Convertible Grove - Shetland Wool",
-    "price_yen": "¥7,700",
-    "url": "https://onlinestore.nepenthes.co.jp/products/convertible-grove-shetland-wool-2",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY068_C-Loden_1.jpg?v=1784879134",
-    "created": "2026-07-24",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Loden",
-      "available": false
-     }
-    ],
-    "code": "TY068C",
-    "date": "2026-07-24"
-   },
-   {
     "id": "nep-8672550420663",
     "title": "Souvenir Pant - Knit Pile",
     "price_yen": "¥35,200",
@@ -10984,23 +10958,6 @@
     "date": "2026-07-15"
    },
    {
-    "id": "nep-8664292032695",
-    "title": "L/S Mock Neck Tee - Poly Jersey",
-    "price_yen": "¥13,200",
-    "url": "https://onlinestore.nepenthes.co.jp/products/l-s-mock-neck-tee-poly-jersey-22",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/QV359B-0.jpg?v=1737507349",
-    "created": "2026-07-14",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Dk. Purple",
-      "available": false
-     }
-    ],
-    "code": "TY399B",
-    "date": "2026-07-14"
-   },
-   {
     "id": "nep-8664285511863",
     "title": "Papillon Emb. Boot-Cut Jean - 12oz Denim",
     "price_yen": "¥31,900",
@@ -11817,23 +11774,6 @@
     "date": "2026-09-13"
    },
    {
-    "id": "nep-8774890553527",
-    "title": "CB Gusset Sports Jacket - PE/W Gabardine",
-    "price_yen": "¥51,700",
-    "url": "https://onlinestore.nepenthes.co.jp/products/cb-gusset-sports-jacket-pe-w-gabar-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY251_C-Black_1.jpg?v=1789273646",
-    "created": "2026-09-13",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY251C",
-    "date": "2026-09-13"
-   },
-   {
     "id": "nep-8774888554679",
     "title": "Travel Vest - Harris Tweed",
     "price_yen": "¥79,200",
@@ -11942,11 +11882,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/shawl-collar-coat-wool-jacquard-1",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY122_B-Papillon_1.jpg?v=1789000836",
     "created": "2026-09-09",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Papillon",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY122B",
@@ -12579,23 +12519,6 @@
      }
     ],
     "code": "TY222B",
-    "date": "2026-08-07"
-   },
-   {
-    "id": "nep-8701049536695",
-    "title": "Sports Jacket - Crocodile Jacquard Chintz",
-    "price_yen": "¥84,700",
-    "url": "https://onlinestore.nepenthes.co.jp/products/sports-jacket-crocodile-jacq-chintz-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY157_B-Black_1.jpg?v=1786164971",
-    "created": "2026-08-07",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY157B",
     "date": "2026-08-07"
    },
    {
@@ -16679,23 +16602,6 @@
     "date": "2026-12-16"
    },
    {
-    "id": "nep-16078206369975",
-    "title": "H.D. Sweat Pant - Bright Jersey",
-    "price_yen": "¥25,300",
-    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-sweat-pant-bright-jersey-17",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY369_C-Black_1.jpg?v=1787722981",
-    "created": "2026-12-16",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "UZ217C",
-    "date": "2026-12-16"
-   },
-   {
     "id": "nep-16078206763191",
     "title": "V Neck Cardigan - Geome Raschel Lace",
     "price_yen": "¥20,900",
@@ -16796,6 +16702,40 @@
     ],
     "code": "UZ424A",
     "date": "2026-12-16"
+   },
+   {
+    "id": "nep-16092710240439",
+    "title": "H.D. Buggy Jean - 12oz Denim",
+    "price_yen": "¥37,400",
+    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-buggy-jean-12oz-denim-6",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/QV159A-0.jpg?v=1744072209",
+    "created": "2026-12-19",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Indigo",
+      "available": true
+     }
+    ],
+    "code": "UZ071A",
+    "date": "2026-12-19"
+   },
+   {
+    "id": "nep-16092710502583",
+    "title": "H.D. Buggy Jean - 12oz Denim",
+    "price_yen": "¥37,400",
+    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-buggy-jean-12oz-denim-7",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/QV159B-0.jpg?v=1743380881",
+    "created": "2026-12-19",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Black",
+      "available": true
+     }
+    ],
+    "code": "UZ071B",
+    "date": "2026-12-19"
    }
   ],
   "STUDIOUS": [
