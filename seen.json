@@ -7904,11 +7904,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/multi-button-bd-shirt",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY2002A-00.jpg?v=1787809753",
     "created": "2026-08-27",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Green",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY2002A",
@@ -12511,11 +12511,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/darts-bottom-jean-jkt-13ozpythonjacq-1",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY222_B-Black_1.jpg?v=1786165112",
     "created": "2026-08-07",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY222B",
@@ -12596,11 +12596,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/short-sports-jkt-poly-d-clothstretch",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY325_A-Brown_1.jpg?v=1785648370",
     "created": "2026-08-01",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Brown",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY325A",
@@ -19778,7 +19778,7 @@
      },
      {
       "name": "グレー",
-      "available": true
+      "available": false
      }
     ],
     "code": "",
