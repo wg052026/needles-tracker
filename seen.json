@@ -7183,6 +7183,10 @@
   "mix-10516559364161": {
    "first": "2026-12-08",
    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - C/PE VELOUR"
+  },
+  "mix-10560737509441": {
+   "first": "2026-12-16",
+   "title": "NEEDLES（ニードルズ） B'2nd EXCLUSIVE 別注H.D. Track Pant - Denim"
   }
  },
  "_snapshots": {
@@ -7817,23 +7821,6 @@
     "date": "2026-10-05"
    },
    {
-    "id": "nep-8760551473335",
-    "title": "Mohair Crew Neck Cardigan - Solid",
-    "price_yen": "¥34,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/mohair-crew-neck-cardigan-solid-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY415_B-BlueGrey_1.jpg?v=1789008258",
-    "created": "2026-09-09",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Blue Grey",
-      "available": true
-     }
-    ],
-    "code": "TY415B",
-    "date": "2026-09-09"
-   },
-   {
     "id": "nep-8806289539255",
     "title": "L/S Pocket Tee - Cotton Jersey",
     "price_yen": "¥15,400",
@@ -7899,23 +7886,6 @@
      }
     ],
     "code": "TY2004A",
-    "date": "2026-08-27"
-   },
-   {
-    "id": "nep-8735646220471",
-    "title": "〈NEEDLES〉 x 〈BROOKS BROTHERS〉Multi Button BD Shirt",
-    "price_yen": "¥34,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/multi-button-bd-shirt",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY2002A-00.jpg?v=1787809753",
-    "created": "2026-08-27",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Green",
-      "available": false
-     }
-    ],
-    "code": "TY2002A",
     "date": "2026-08-27"
    },
    {
@@ -11019,11 +10989,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/tool-tote-small-5",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/RW080B-0.jpg?v=1754805695",
     "created": "2026-07-14",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY090B",
@@ -11880,23 +11850,6 @@
     "date": "2026-09-09"
    },
    {
-    "id": "nep-8760505303223",
-    "title": "Shawl Collar Coat - Wool Jacquard",
-    "price_yen": "¥121,000",
-    "url": "https://onlinestore.nepenthes.co.jp/products/shawl-collar-coat-wool-jacquard-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY122_B-Papillon_1.jpg?v=1789000836",
-    "created": "2026-09-09",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Papillon",
-      "available": false
-     }
-    ],
-    "code": "TY122B",
-    "date": "2026-09-09"
-   },
-   {
     "id": "nep-8760502550711",
     "title": "Miles Jacket - Faded Windowpane / Faded Stripe",
     "price_yen": "¥60,500",
@@ -12509,23 +12462,6 @@
     "date": "2026-08-07"
    },
    {
-    "id": "nep-8701049897143",
-    "title": "Darts Bottom Jean Jacket - 13oz Python Jacquard",
-    "price_yen": "¥45,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/darts-bottom-jean-jkt-13ozpythonjacq-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY222_B-Black_1.jpg?v=1786165112",
-    "created": "2026-08-07",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY222B",
-    "date": "2026-08-07"
-   },
-   {
     "id": "nep-8693349646519",
     "title": "Zipped Sweat Pant - Bright Jersey",
     "price_yen": "¥20,900",
@@ -12591,23 +12527,6 @@
      }
     ],
     "code": "TY327A",
-    "date": "2026-08-01"
-   },
-   {
-    "id": "nep-8693344567479",
-    "title": "Short Sports Jacket - Poly D.Cloth Stretch",
-    "price_yen": "¥51,700",
-    "url": "https://onlinestore.nepenthes.co.jp/products/short-sports-jkt-poly-d-clothstretch",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY325_A-Brown_1.jpg?v=1785648370",
-    "created": "2026-08-01",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Brown",
-      "available": false
-     }
-    ],
-    "code": "TY325A",
     "date": "2026-08-01"
    },
    {
@@ -18662,6 +18581,27 @@
   ],
   "MIX.TOKYO": [
    {
+    "id": "mix-10560737509441",
+    "title": "NEEDLES（ニードルズ） B'2nd EXCLUSIVE 別注H.D. Track Pant - Denim",
+    "price_yen": "¥28,000",
+    "url": "https://mix.tokyo/products/7857111221",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7857111221-010_MAIN.jpg?v=1797506313",
+    "created": "2026-12-16",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     },
+     {
+      "name": "インディゴ",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-12-16"
+   },
+   {
     "id": "mix-10527349014593",
     "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】TRACK JACKET - C/PE VELOUR",
     "price_yen": "¥31,000",
@@ -18710,11 +18650,11 @@
     "url": "https://mix.tokyo/products/7847152258",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847152258-010_MAIN.jpg?v=1797332769",
     "created": "2026-12-10",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "ブラック",
-      "available": true
+      "available": false
      }
     ],
     "code": "",
@@ -19911,6 +19851,69 @@
     ],
     "code": "",
     "date": "2026-05-14"
+   },
+   {
+    "id": "mix-7992829083713",
+    "title": "NEEDLES/ニードルズ/H.D.PANT - BDU",
+    "price_yen": "¥24,000",
+    "url": "https://mix.tokyo/products/7846210330",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7846210330-310_MAIN.jpg?v=1785485541",
+    "created": "2026-07-24",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     },
+     {
+      "name": "オリーブ",
+      "available": false
+     }
+    ],
+    "code": "",
+    "date": "2026-07-24"
+   },
+   {
+    "id": "mix-7992828624961",
+    "title": "NEEDLES/ニードルズ/H.D.JEAN - 12oz DENIM",
+    "price_yen": "¥29,000",
+    "url": "https://mix.tokyo/products/7846211267",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7846211267-010_MAIN.jpg?v=1785485601",
+    "created": "2026-07-24",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     },
+     {
+      "name": "インディゴ",
+      "available": false
+     }
+    ],
+    "code": "",
+    "date": "2026-07-24"
+   },
+   {
+    "id": "mix-7992828264513",
+    "title": "NEEDLES/ニードルズ/H.D.BUGGY JEAN - 12oz DENIM",
+    "price_yen": "¥29,000",
+    "url": "https://mix.tokyo/products/7846211268",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7846211268-367_MAIN.jpg?v=1785485609",
+    "created": "2026-07-24",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     },
+     {
+      "name": "インディゴ",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-07-24"
    }
   ]
  }
