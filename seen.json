@@ -18674,7 +18674,7 @@
      },
      {
       "name": "インディゴ",
-      "available": true
+      "available": false
      }
     ],
     "code": "",
@@ -18695,7 +18695,7 @@
      },
      {
       "name": "オフホワイト",
-      "available": true
+      "available": false
      }
     ],
     "code": "",
