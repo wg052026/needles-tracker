@@ -7203,6 +7203,10 @@
   "mix-10585176703041": {
    "first": "2026-12-21",
    "title": "Needles/ニードルズ 別注H.D. Track Pant - 6oz DENIM"
+  },
+  "mix-7502588018753": {
+   "first": "2025-01-22",
+   "title": "NEEDLES(ニードルズ)S/S ONE-UP SHIRT - PE/CU/N/C/R CHIFFON STRIPE JQ."
   }
  },
  "_snapshots": {
@@ -7350,11 +7354,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant-poly-smooth-38",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY355C-0.jpg?v=1789023021",
     "created": "2026-09-09",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY355C",
@@ -7792,11 +7796,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/rib-collar-track-jacket-c-pevelour",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY358-0.jpg?v=1785122977",
     "created": "2026-07-17",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Green",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY358A",
@@ -10988,11 +10992,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/rabbit-fur-bucket-hat-animal-print",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY084_A-Leopard_1.jpg?v=1793080618",
     "created": "2026-10-26",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Leopard",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY084A",
@@ -15350,6 +15354,23 @@
   ],
   "MIX.TOKYO": [
    {
+    "id": "mix-7502588018753",
+    "title": "NEEDLES(ニードルズ)S/S ONE-UP SHIRT - PE/CU/N/C/R CHIFFON STRIPE JQ.",
+    "price_yen": "¥20,300",
+    "url": "https://mix.tokyo/products/7854120300",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7854120300-120_SUB.jpg?v=1783959252",
+    "created": "2025-01-22",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ネイビー",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2025-01-22"
+   },
+   {
     "id": "mix-10585179422785",
     "title": "Needles/ニードルズ　別注Darts Bottom Jean Jacket - 12oz Denim",
     "price_yen": "¥63,000",
@@ -15440,11 +15461,11 @@
     "url": "https://mix.tokyo/products/7847152261",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847152261-020_MAIN.jpg?v=1797332768",
     "created": "2026-12-10",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "グレー",
-      "available": true
+      "available": false
      },
      {
       "name": "オフホワイト",
@@ -15459,7 +15480,7 @@
     "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - C/PE VELOUR",
     "price_yen": "¥31,000",
     "url": "https://mix.tokyo/products/7847110274",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847110274-020_MAIN.jpg?v=1797332764",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847110274-020_MAIN.jpg?v=1798023821",
     "created": "2026-12-08",
     "soldout": false,
     "colors": [
