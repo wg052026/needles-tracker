@@ -7207,6 +7207,18 @@
   "mix-7502588018753": {
    "first": "2025-01-22",
    "title": "NEEDLES(ニードルズ)S/S ONE-UP SHIRT - PE/CU/N/C/R CHIFFON STRIPE JQ."
+  },
+  "mix-10527347998785": {
+   "first": "2026-12-10",
+   "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】TRACK JACKET - C/PE VELOUR - BLACK LAME"
+  },
+  "mix-10511489859649": {
+   "first": "2026-12-07",
+   "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】ZIPPED TRACK HOODY - SYNTHETIC LEATHER W"
+  },
+  "mix-10511489466433": {
+   "first": "2026-12-07",
+   "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - SYNTHETIC LEATHER W"
   }
  },
  "_snapshots": {
@@ -15354,6 +15366,57 @@
   ],
   "MIX.TOKYO": [
    {
+    "id": "mix-10527347998785",
+    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】TRACK JACKET - C/PE VELOUR - BLACK LAME",
+    "price_yen": "¥33,000",
+    "url": "https://mix.tokyo/products/7847152260",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847152260-010_MAIN.jpg?v=1798023792",
+    "created": "2026-12-10",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-12-10"
+   },
+   {
+    "id": "mix-10511489859649",
+    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】ZIPPED TRACK HOODY - SYNTHETIC LEATHER W",
+    "price_yen": "¥49,000",
+    "url": "https://mix.tokyo/products/7847152714",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847152714-010_MAIN.jpg?v=1798023821",
+    "created": "2026-12-07",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-12-07"
+   },
+   {
+    "id": "mix-10511489466433",
+    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - SYNTHETIC LEATHER W",
+    "price_yen": "¥43,000",
+    "url": "https://mix.tokyo/products/7847110740",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847110740-010_MAIN.jpg?v=1798023805",
+    "created": "2026-12-07",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-12-07"
+   },
+   {
     "id": "mix-7502588018753",
     "title": "NEEDLES(ニードルズ)S/S ONE-UP SHIRT - PE/CU/N/C/R CHIFFON STRIPE JQ.",
     "price_yen": "¥20,300",
@@ -15375,7 +15438,7 @@
     "title": "Needles/ニードルズ　別注Darts Bottom Jean Jacket - 12oz Denim",
     "price_yen": "¥63,000",
     "url": "https://mix.tokyo/products/7817152241",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152241-432_MAIN.jpg?v=1797899424",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817152241-432_MAIN.jpg?v=1798052620",
     "created": "2026-12-21",
     "soldout": false,
     "colors": [
@@ -15396,7 +15459,7 @@
     "title": "Needles/ニードルズ　別注H.D. Jean - 12oz Denim",
     "price_yen": "¥56,000",
     "url": "https://mix.tokyo/products/7817111212",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817111212-432_MAIN.jpg?v=1797899423",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817111212-432_MAIN.jpg?v=1798052633",
     "created": "2026-12-21",
     "soldout": false,
     "colors": [
@@ -15417,7 +15480,7 @@
     "title": "Needles/ニードルズ 別注H.D. Track Pant - 6oz DENIM",
     "price_yen": "¥27,000",
     "url": "https://mix.tokyo/products/7817111211",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817111211-367_MAIN.jpg?v=1797899423",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7817111211-367_MAIN.jpg?v=1798052630",
     "created": "2026-12-21",
     "soldout": false,
     "colors": [
