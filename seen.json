@@ -7227,6 +7227,10 @@
   "mix-10511489466433": {
    "first": "2026-12-07",
    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - SYNTHETIC LEATHER W"
+  },
+  "mix-10595757555777": {
+   "first": "2026-12-23",
+   "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - C/PE VELOUR - BLACK LAME"
   }
  },
  "_snapshots": {
@@ -8819,11 +8823,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/convertible-grove-shetland-wool-1",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY068_B-Twilight_1.jpg?v=1784879169",
     "created": "2026-07-24",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Twilight",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY068B",
@@ -10060,11 +10064,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/balloon-track-skirt-bright-jersey-6",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY364_A-Navy_1.jpg?v=1785649385",
     "created": "2026-08-01",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Navy",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY364A",
@@ -10757,11 +10761,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/deconstructed-zipped-sweat-6",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY375_C-ForestGreen_1.jpg?v=1792394368",
     "created": "2026-10-19",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Forest",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY375C",
@@ -15339,6 +15343,23 @@
    }
   ],
   "MIX.TOKYO": [
+   {
+    "id": "mix-10595757555777",
+    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - C/PE VELOUR - BLACK LAME",
+    "price_yen": "¥33,000",
+    "url": "https://mix.tokyo/products/7847110273",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847110273-010_MAIN.jpg?v=1798110277",
+    "created": "2026-12-23",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-12-23"
+   },
    {
     "id": "mix-10527347998785",
     "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】TRACK JACKET - C/PE VELOUR - BLACK LAME",
