@@ -5751,6 +5751,14 @@
   "nep-16092710502583": {
    "first": "2026-12-19",
    "title": "H.D. Buggy Jean - 12oz Denim"
+  },
+  "nep-16078171177143": {
+   "first": "2026-12-16",
+   "title": "Stole - Cotton Gauze"
+  },
+  "nep-16078171308215": {
+   "first": "2026-12-16",
+   "title": "Stole - Cotton Gauze"
   }
  },
  "STUDIOUS": {
@@ -7275,23 +7283,6 @@
     "date": "2026-10-19"
    },
    {
-    "id": "nep-8672552517815",
-    "title": "Rib Collar Track Jacket - C/PE Velour",
-    "price_yen": "¥34,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/rib-collar-track-jacket-c-pevelour-2",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY358_C-Charcoal_1_c2fd0926-8162-472c-9044-71e9f07d616b.jpg?v=1785121844",
-    "created": "2026-07-17",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Charcoal",
-      "available": true
-     }
-    ],
-    "code": "TY358C",
-    "date": "2026-07-17"
-   },
-   {
     "id": "nep-8760535449783",
     "title": "Boot-Cut Track Pant - C/PE Velour",
     "price_yen": "¥28,600",
@@ -7358,23 +7349,6 @@
     ],
     "code": "TY062D",
     "date": "2026-08-01"
-   },
-   {
-    "id": "nep-8760530665655",
-    "title": "H.D. Track Pant - Poly Smooth",
-    "price_yen": "¥23,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant-poly-smooth-38",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY355C-0.jpg?v=1789023021",
-    "created": "2026-09-09",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY355C",
-    "date": "2026-09-09"
    },
    {
     "id": "nep-15968599572663",
@@ -7799,23 +7773,6 @@
      }
     ],
     "code": "TY359C",
-    "date": "2026-07-17"
-   },
-   {
-    "id": "nep-8672552124599",
-    "title": "Rib Collar Track Jacket - C/PE Velour",
-    "price_yen": "¥34,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/rib-collar-track-jacket-c-pevelour",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY358-0.jpg?v=1785122977",
-    "created": "2026-07-17",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Green",
-      "available": false
-     }
-    ],
-    "code": "TY358A",
     "date": "2026-07-17"
    },
    {
@@ -10998,23 +10955,6 @@
     "date": "2025-11-06"
    },
    {
-    "id": "nep-15902219370679",
-    "title": "Rabbit Fur Bucket Hat - Animal Printed",
-    "price_yen": "¥39,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/rabbit-fur-bucket-hat-animal-print",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY084_A-Leopard_1.jpg?v=1793080618",
-    "created": "2026-10-26",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Leopard",
-      "available": false
-     }
-    ],
-    "code": "TY084A",
-    "date": "2026-10-26"
-   },
-   {
     "id": "nep-15902268752055",
     "title": "〈NEEDLES〉x〈WOBURN WALK〉Track Pant - Poly Smooth",
     "price_yen": "¥24,200",
@@ -12882,6 +12822,40 @@
      }
     ],
     "code": "UZ352A",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "nep-16078171177143",
+    "title": "Stole - Cotton Gauze",
+    "price_yen": "¥7,700",
+    "url": "https://onlinestore.nepenthes.co.jp/products/stole-cotton-gauze-26",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX060A-0.jpg?v=1767069313",
+    "created": "2026-12-16",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Red",
+      "available": true
+     }
+    ],
+    "code": "UZ354A",
+    "date": "2026-12-16"
+   },
+   {
+    "id": "nep-16078171308215",
+    "title": "Stole - Cotton Gauze",
+    "price_yen": "¥7,700",
+    "url": "https://onlinestore.nepenthes.co.jp/products/stole-cotton-gauze-27",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX060B-0.jpg?v=1767069336",
+    "created": "2026-12-16",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Eggplant",
+      "available": true
+     }
+    ],
+    "code": "UZ354B",
     "date": "2026-12-16"
    },
    {
@@ -15524,11 +15498,11 @@
     "url": "https://mix.tokyo/products/7847152261",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847152261-020_MAIN.jpg?v=1797332768",
     "created": "2026-12-10",
-    "soldout": true,
+    "soldout": false,
     "colors": [
      {
       "name": "グレー",
-      "available": false
+      "available": true
      },
      {
       "name": "オフホワイト",
@@ -15566,11 +15540,11 @@
     "url": "https://mix.tokyo/products/7847152258",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847152258-010_MAIN.jpg?v=1797332769",
     "created": "2026-12-10",
-    "soldout": true,
+    "soldout": false,
     "colors": [
      {
       "name": "ブラック",
-      "available": false
+      "available": true
      }
     ],
     "code": "",
