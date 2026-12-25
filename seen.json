@@ -5759,6 +5759,22 @@
   "nep-16078171308215": {
    "first": "2026-12-16",
    "title": "Stole - Cotton Gauze"
+  },
+  "nep-16102802849975": {
+   "first": "2026-12-21",
+   "title": "Bucket Hat - Assorted Patches"
+  },
+  "nep-16102805012663": {
+   "first": "2026-12-21",
+   "title": "Silk Scarf"
+  },
+  "nep-16102805209271": {
+   "first": "2026-12-21",
+   "title": "Silk Scarf"
+  },
+  "nep-16102804914359": {
+   "first": "2026-12-21",
+   "title": "Silk Scarf"
   }
  },
  "STUDIOUS": {
@@ -13422,6 +13438,74 @@
     ],
     "code": "UZ071B",
     "date": "2026-12-19"
+   },
+   {
+    "id": "nep-16102802849975",
+    "title": "Bucket Hat - Assorted Patches",
+    "price_yen": "¥33,000",
+    "url": "https://onlinestore.nepenthes.co.jp/products/bucket-hat-assorted-patches",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/UZ340_Indigo_1.jpg?v=1797847621",
+    "created": "2026-12-21",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Indigo",
+      "available": true
+     }
+    ],
+    "code": "UZ340",
+    "date": "2026-12-21"
+   },
+   {
+    "id": "nep-16102805012663",
+    "title": "Silk Scarf",
+    "price_yen": "¥25,300",
+    "url": "https://onlinestore.nepenthes.co.jp/products/silk-scarf-4",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/UZ355_C-Green_1.jpg?v=1797847714",
+    "created": "2026-12-21",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Green",
+      "available": true
+     }
+    ],
+    "code": "UZ355C",
+    "date": "2026-12-21"
+   },
+   {
+    "id": "nep-16102805209271",
+    "title": "Silk Scarf",
+    "price_yen": "¥25,300",
+    "url": "https://onlinestore.nepenthes.co.jp/products/silk-scarf-5",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/UZ355_D-Black_1.jpg?v=1797847730",
+    "created": "2026-12-21",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Black",
+      "available": true
+     }
+    ],
+    "code": "UZ355D",
+    "date": "2026-12-21"
+   },
+   {
+    "id": "nep-16102804914359",
+    "title": "Silk Scarf",
+    "price_yen": "¥25,300",
+    "url": "https://onlinestore.nepenthes.co.jp/products/silk-scarf-3",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/UZ355_B-Purple_1.jpg?v=1797847693",
+    "created": "2026-12-21",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Purple",
+      "available": true
+     }
+    ],
+    "code": "UZ355B",
+    "date": "2026-12-21"
    }
   ],
   "STUDIOUS": [
@@ -16702,61 +16786,6 @@
      },
      {
       "name": "チャコール",
-      "available": false
-     }
-    ],
-    "code": "",
-    "date": "2026-05-14"
-   },
-   {
-    "id": "mix-7912098431041",
-    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - COTTON JERSEY",
-    "price_yen": "¥28,000",
-    "url": "https://mix.tokyo/products/7846210256",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7846210256-010_MAIN.jpg?v=1787338968",
-    "created": "2026-05-26",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "ブラック",
-      "available": false
-     },
-     {
-      "name": "グレー",
-      "available": false
-     }
-    ],
-    "code": "",
-    "date": "2026-05-26"
-   },
-   {
-    "id": "mix-7901883531329",
-    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - C/PE VELOUR（BLACK）",
-    "price_yen": "¥29,000",
-    "url": "https://mix.tokyo/products/7846210255",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7846210255-010_MAIN.jpg?v=1787338973",
-    "created": "2026-05-14",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "ブラック",
-      "available": true
-     }
-    ],
-    "code": "",
-    "date": "2026-05-14"
-   },
-   {
-    "id": "mix-7901882974273",
-    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D. TRACK PANT - C/PE VEROUR(NAVY)",
-    "price_yen": "¥29,000",
-    "url": "https://mix.tokyo/products/7846210254",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7846210254-120_MAIN.jpg?v=1787338969",
-    "created": "2026-05-14",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "ネイビー",
       "available": false
      }
     ],
