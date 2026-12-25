@@ -7247,6 +7247,10 @@
   "mix-10595757555777": {
    "first": "2026-12-23",
    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - C/PE VELOUR - BLACK LAME"
+  },
+  "mix-10595759325249": {
+   "first": "2026-12-23",
+   "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】TRACK JACKET - SYNTHETIC LEATHER"
   }
  },
  "_snapshots": {
@@ -15427,6 +15431,23 @@
    }
   ],
   "MIX.TOKYO": [
+   {
+    "id": "mix-10595759325249",
+    "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】TRACK JACKET - SYNTHETIC LEATHER",
+    "price_yen": "¥48,000",
+    "url": "https://mix.tokyo/products/7847152259",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847152259-010_MAIN.jpg?v=1798110280",
+    "created": "2026-12-23",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "ブラック",
+      "available": true
+     }
+    ],
+    "code": "",
+    "date": "2026-12-23"
+   },
    {
     "id": "mix-10595757555777",
     "title": "NEEDLES/ニードルズ/【LHP EXCLUSIVE】H.D.TRACK PANT - C/PE VELOUR - BLACK LAME",
