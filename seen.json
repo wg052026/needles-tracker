@@ -7409,23 +7409,6 @@
     "date": "2026-11-17"
    },
    {
-    "id": "nep-15902268489911",
-    "title": "〈NEEDLES〉x〈WOBURN WALK〉Track Jacket - Poly Smooth",
-    "price_yen": "¥29,700",
-    "url": "https://onlinestore.nepenthes.co.jp/products/track-jacket-poly-smooth-42",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY550-1.jpg?v=1793175379",
-    "created": "2026-10-26",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY550",
-    "date": "2026-10-26"
-   },
-   {
     "id": "nep-8811527012535",
     "title": "〈NEEDLES〉x〈SUN SURF〉Hawaiian Shirt",
     "price_yen": "¥38,500",
@@ -8837,23 +8820,6 @@
     "date": "2026-08-01"
    },
    {
-    "id": "nep-8685769326775",
-    "title": "Convertible Grove - Shetland Wool",
-    "price_yen": "¥7,700",
-    "url": "https://onlinestore.nepenthes.co.jp/products/convertible-grove-shetland-wool-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY068_B-Twilight_1.jpg?v=1784879169",
-    "created": "2026-07-24",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Twilight",
-      "available": false
-     }
-    ],
-    "code": "TY068B",
-    "date": "2026-07-24"
-   },
-   {
     "id": "nep-8666554302647",
     "title": "Tenugui Bandana - Paisley",
     "price_yen": "¥3,520",
@@ -10078,23 +10044,6 @@
     "date": "2026-08-01"
    },
    {
-    "id": "nep-8693349417143",
-    "title": "Balloon Track Skirt - Bright Jersey",
-    "price_yen": "¥27,500",
-    "url": "https://onlinestore.nepenthes.co.jp/products/balloon-track-skirt-bright-jersey-6",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY364_A-Navy_1.jpg?v=1785649385",
-    "created": "2026-08-01",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Navy",
-      "available": false
-     }
-    ],
-    "code": "TY364A",
-    "date": "2026-08-01"
-   },
-   {
     "id": "nep-8693330215095",
     "title": "Bucket Hat - Shetland Wool",
     "price_yen": "¥11,000",
@@ -10772,23 +10721,6 @@
      }
     ],
     "code": "TY253B",
-    "date": "2026-10-19"
-   },
-   {
-    "id": "nep-8855960584375",
-    "title": "Deconstructed Zipped Sweat",
-    "price_yen": "¥42,900",
-    "url": "https://onlinestore.nepenthes.co.jp/products/deconstructed-zipped-sweat-6",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY375_C-ForestGreen_1.jpg?v=1792394368",
-    "created": "2026-10-19",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Forest",
-      "available": false
-     }
-    ],
-    "code": "TY375C",
     "date": "2026-10-19"
    },
    {
@@ -16316,7 +16248,7 @@
      },
      {
       "name": "パープル",
-      "available": true
+      "available": false
      },
      {
       "name": "ネイビー",
@@ -16404,7 +16336,7 @@
      },
      {
       "name": "ネイビー",
-      "available": true
+      "available": false
      }
     ],
     "code": "",
@@ -16475,7 +16407,7 @@
      },
      {
       "name": "パープル",
-      "available": true
+      "available": false
      },
      {
       "name": "ネイビー",
