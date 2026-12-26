@@ -7347,11 +7347,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/pleated-track-skirt-poly-smooth-11",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY357_C-Black_1.jpg?v=1790481262",
     "created": "2026-09-26",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY357C",
@@ -8112,11 +8112,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/sleeveless-shirt-bright-jersey-3",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX426A-0.jpg?v=1772948482",
     "created": "2026-03-08",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Purple",
-      "available": true
+      "available": false
      }
     ],
     "code": "SX426A",
