@@ -5775,6 +5775,10 @@
   "nep-16102804914359": {
    "first": "2026-12-21",
    "title": "Silk Scarf"
+  },
+  "nep-8366954643639": {
+   "first": "2026-01-23",
+   "title": "Rib Collar Track Jacket - C/PE Velour"
   }
  },
  "STUDIOUS": {
@@ -7307,6 +7311,23 @@
     "date": "2026-10-19"
    },
    {
+    "id": "nep-8672552517815",
+    "title": "Rib Collar Track Jacket - C/PE Velour",
+    "price_yen": "¥34,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/rib-collar-track-jacket-c-pevelour-2",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY358_C-Charcoal_1_c2fd0926-8162-472c-9044-71e9f07d616b.jpg?v=1785121844",
+    "created": "2026-07-17",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Charcoal",
+      "available": true
+     }
+    ],
+    "code": "TY358C",
+    "date": "2026-07-17"
+   },
+   {
     "id": "nep-8760535449783",
     "title": "Boot-Cut Track Pant - C/PE Velour",
     "price_yen": "¥28,600",
@@ -7341,23 +7362,6 @@
     "date": "2026-09-29"
    },
    {
-    "id": "nep-8806289277111",
-    "title": "Pleated Track Skirt - Poly Smooth",
-    "price_yen": "¥23,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/pleated-track-skirt-poly-smooth-11",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY357_C-Black_1.jpg?v=1790481262",
-    "created": "2026-09-26",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY357C",
-    "date": "2026-09-26"
-   },
-   {
     "id": "nep-8693329232055",
     "title": "Watch Cap - Shetland Wool",
     "price_yen": "¥11,000",
@@ -7373,6 +7377,23 @@
     ],
     "code": "TY062D",
     "date": "2026-08-01"
+   },
+   {
+    "id": "nep-8760530665655",
+    "title": "H.D. Track Pant - Poly Smooth",
+    "price_yen": "¥23,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant-poly-smooth-38",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY355C-0.jpg?v=1789023021",
+    "created": "2026-09-09",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Black",
+      "available": true
+     }
+    ],
+    "code": "TY355C",
+    "date": "2026-09-09"
    },
    {
     "id": "nep-15968599572663",
@@ -7630,6 +7651,23 @@
     "date": "2026-09-26"
    },
    {
+    "id": "nep-8806289244343",
+    "title": "Pleated Track Skirt - Poly Smooth",
+    "price_yen": "¥23,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/pleated-track-skirt-poly-smooth-10",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY357_B-Purple_1.jpg?v=1790481305",
+    "created": "2026-09-26",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Purple",
+      "available": true
+     }
+    ],
+    "code": "TY357B",
+    "date": "2026-09-26"
+   },
+   {
     "id": "nep-8735646384311",
     "title": "〈NEEDLES〉 x 〈BROOKS BROTHERS〉Mohair V Neck Sweater - Argyle",
     "price_yen": "¥49,500",
@@ -7687,11 +7725,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/deconstructed-h-d-sweat-pant-4",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY377_C-ForestGreen_1.jpg?v=1789878228",
     "created": "2026-09-19",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Forest",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY377C",
@@ -7851,6 +7889,40 @@
     "date": "2024-07-02"
    },
    {
+    "id": "nep-8366954643639",
+    "title": "Rib Collar Track Jacket - C/PE Velour",
+    "price_yen": "¥34,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/rib-collar-track-jkt-c-pe-velour-4",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX413B-0_4722dbcb-5bbd-4770-be30-cfd6c6ed74f6.jpg?v=1772602332",
+    "created": "2026-01-23",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Taupe",
+      "available": true
+     }
+    ],
+    "code": "SX413B",
+    "date": "2026-01-23"
+   },
+   {
+    "id": "nep-8693348827319",
+    "title": "Boot-Cut Track Pant - Poly Smooth",
+    "price_yen": "¥23,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/boot-cut-track-pant-poly-smooth-29",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY353C-0.jpg?v=1785984396",
+    "created": "2026-08-01",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Black",
+      "available": true
+     }
+    ],
+    "code": "TY353C",
+    "date": "2026-08-01"
+   },
+   {
     "id": "nep-8664293540023",
     "title": "L/S Crew Neck Tee - Poly Jersey",
     "price_yen": "¥13,200",
@@ -7917,6 +7989,23 @@
     ],
     "code": "RW2005E",
     "date": "2025-06-26"
+   },
+   {
+    "id": "nep-8693348794551",
+    "title": "Boot-Cut Track Pant - Poly Smooth",
+    "price_yen": "¥23,100",
+    "url": "https://onlinestore.nepenthes.co.jp/products/boot-cut-track-pant-poly-smooth-28",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY353B-0.jpg?v=1785984423",
+    "created": "2026-08-01",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Purple",
+      "available": true
+     }
+    ],
+    "code": "TY353B",
+    "date": "2026-08-01"
    },
    {
     "id": "nep-8490242375863",
@@ -8104,23 +8193,6 @@
     ],
     "code": "TY067C",
     "date": "2026-07-15"
-   },
-   {
-    "id": "nep-8490242605239",
-    "title": "Sleeveless Shirt - Bright Jersey",
-    "price_yen": "¥17,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/sleeveless-shirt-bright-jersey-3",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX426A-0.jpg?v=1772948482",
-    "created": "2026-03-08",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": false
-     }
-    ],
-    "code": "SX426A",
-    "date": "2026-03-08"
    },
    {
     "id": "nep-8311419764919",
@@ -10909,6 +10981,40 @@
     ],
     "code": "RW428C",
     "date": "2025-11-06"
+   },
+   {
+    "id": "nep-15902269702327",
+    "title": "〈NEEDLES〉x〈WOBURN WALK〉Track Pant - Bondage / Poly Smooth",
+    "price_yen": "¥35,200",
+    "url": "https://onlinestore.nepenthes.co.jp/products/track-pant-bondage-poly-smooth",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A9103-00.jpg?v=1793348709",
+    "created": "2026-10-26",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Black",
+      "available": true
+     }
+    ],
+    "code": "TY554",
+    "date": "2026-10-26"
+   },
+   {
+    "id": "nep-15902269374647",
+    "title": "〈NEEDLES〉x〈WOBURN WALK〉Track Jacket - Bondage / Poly Smooth",
+    "price_yen": "¥41,800",
+    "url": "https://onlinestore.nepenthes.co.jp/products/track-jacket-bondage-poly-smooth",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY553-1_jpg.jpg?v=1793175327",
+    "created": "2026-10-26",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Black",
+      "available": true
+     }
+    ],
+    "code": "TY553",
+    "date": "2026-10-26"
    },
    {
     "id": "nep-15902268752055",
