@@ -7719,23 +7719,6 @@
     "date": "2026-08-27"
    },
    {
-    "id": "nep-8792631738551",
-    "title": "Deconstructed H.D. Sweat Pant",
-    "price_yen": "¥46,200",
-    "url": "https://onlinestore.nepenthes.co.jp/products/deconstructed-h-d-sweat-pant-4",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY377_C-ForestGreen_1.jpg?v=1789878228",
-    "created": "2026-09-19",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Forest",
-      "available": false
-     }
-    ],
-    "code": "TY377C",
-    "date": "2026-09-19"
-   },
-   {
     "id": "nep-8733367533751",
     "title": "Bit Loafer - Suede",
     "price_yen": "¥75,900",
@@ -8108,23 +8091,6 @@
     ],
     "code": "RW2005B",
     "date": "2025-06-26"
-   },
-   {
-    "id": "nep-8806289703095",
-    "title": "L/S Pocket Tee - Cotton Jersey",
-    "price_yen": "¥15,400",
-    "url": "https://onlinestore.nepenthes.co.jp/products/l-s-pocket-tee-cotton-jersey-8",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY398_C-Steel_1.jpg?v=1790481148",
-    "created": "2026-09-26",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Steel Blue",
-      "available": true
-     }
-    ],
-    "code": "TY398C",
-    "date": "2026-09-26"
    },
    {
     "id": "nep-8735646253239",
