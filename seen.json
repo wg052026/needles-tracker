@@ -7657,11 +7657,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/pleated-track-skirt-poly-smooth-10",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY357_B-Purple_1.jpg?v=1790481305",
     "created": "2026-09-26",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Purple",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY357B",
@@ -8762,11 +8762,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/h-d-sweat-pant-bright-jersey-14",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY369_B-Purple_1.jpg?v=1789007702",
     "created": "2026-09-09",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Purple",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY369B",
@@ -8796,11 +8796,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/h-d-sweat-pant-bright-jersey-13",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY369_A-Navy_1.jpg?v=1787985121",
     "created": "2026-08-28",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Navy",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY369A",
@@ -15636,7 +15636,7 @@
      },
      {
       "name": "オフホワイト",
-      "available": false
+      "available": true
      }
     ],
     "code": "",
@@ -15800,11 +15800,11 @@
     "url": "https://mix.tokyo/products/7847110269",
     "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7847110269-033_MAIN.jpg?v=1795999338",
     "created": "2026-11-17",
-    "soldout": true,
+    "soldout": false,
     "colors": [
      {
       "name": "オフホワイト",
-      "available": false
+      "available": true
      }
     ],
     "code": "",
