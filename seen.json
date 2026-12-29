@@ -8439,11 +8439,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/dolman-sleeve-track-jkt-bright-jer-1",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX420B-0.jpg?v=1770444218",
     "created": "2026-02-07",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Dk. Green",
-      "available": true
+      "available": false
      }
     ],
     "code": "SX420B",
@@ -11244,11 +11244,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/mini-book-bag",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8893-0.jpg?v=1793753838",
     "created": "2026-11-04",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Polka Dot",
-      "available": true
+      "available": false
      }
     ],
     "code": "TY1493",
