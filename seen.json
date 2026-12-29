@@ -7651,23 +7651,6 @@
     "date": "2026-09-26"
    },
    {
-    "id": "nep-8806289244343",
-    "title": "Pleated Track Skirt - Poly Smooth",
-    "price_yen": "¥23,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/pleated-track-skirt-poly-smooth-10",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY357_B-Purple_1.jpg?v=1790481305",
-    "created": "2026-09-26",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": false
-     }
-    ],
-    "code": "TY357B",
-    "date": "2026-09-26"
-   },
-   {
     "id": "nep-8735646384311",
     "title": "〈NEEDLES〉 x 〈BROOKS BROTHERS〉Mohair V Neck Sweater - Argyle",
     "price_yen": "¥49,500",
@@ -8762,11 +8745,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/h-d-sweat-pant-bright-jersey-14",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY369_B-Purple_1.jpg?v=1789007702",
     "created": "2026-09-09",
-    "soldout": true,
+    "soldout": false,
     "colors": [
      {
       "name": "Purple",
-      "available": false
+      "available": true
      }
     ],
     "code": "TY369B",
@@ -8788,23 +8771,6 @@
     ],
     "code": "TY361B",
     "date": "2026-09-09"
-   },
-   {
-    "id": "nep-8738191474871",
-    "title": "H.D. Sweat Pant - Bright Jersey",
-    "price_yen": "¥23,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-sweat-pant-bright-jersey-13",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY369_A-Navy_1.jpg?v=1787985121",
-    "created": "2026-08-28",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Navy",
-      "available": false
-     }
-    ],
-    "code": "TY369A",
-    "date": "2026-08-28"
    },
    {
     "id": "nep-8735646318775",
@@ -9266,23 +9232,6 @@
     "date": "2026-07-14"
    },
    {
-    "id": "nep-8664270471351",
-    "title": "Field Skirt - Cotton Ripstop",
-    "price_yen": "¥28,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/field-skirt-cotton-ripstop-4",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX160B-0.jpg?v=1773473369",
-    "created": "2026-07-14",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY207B",
-    "date": "2026-07-14"
-   },
-   {
     "id": "nep-8664269750455",
     "title": "Field Short - Cotton Ripstop",
     "price_yen": "¥28,600",
@@ -9637,23 +9586,6 @@
      }
     ],
     "code": "TY203B",
-    "date": "2026-07-14"
-   },
-   {
-    "id": "nep-8664259428535",
-    "title": "Tool Tote - Small",
-    "price_yen": "¥31,900",
-    "url": "https://onlinestore.nepenthes.co.jp/products/tool-tote-small-5",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/RW080B-0.jpg?v=1754805695",
-    "created": "2026-07-14",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY090B",
     "date": "2026-07-14"
    },
    {
