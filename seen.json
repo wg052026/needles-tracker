@@ -8433,23 +8433,6 @@
     "date": "2026-03-08"
    },
    {
-    "id": "nep-8402284282039",
-    "title": "Dolman Sleeve Track Jacket - Bright Jersey",
-    "price_yen": "¥30,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/dolman-sleeve-track-jkt-bright-jer-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX420B-0.jpg?v=1770444218",
-    "created": "2026-02-07",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Dk. Green",
-      "available": false
-     }
-    ],
-    "code": "SX420B",
-    "date": "2026-02-07"
-   },
-   {
     "id": "nep-8178712838327",
     "title": "String Fatigue Pant - Reversed Sateen",
     "price_yen": "¥28,600",
@@ -11236,23 +11219,6 @@
     ],
     "code": "TY570H",
     "date": "2026-07-10"
-   },
-   {
-    "id": "nep-15929595920567",
-    "title": "Mini Book Bag",
-    "price_yen": "¥8,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/mini-book-bag",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A8893-0.jpg?v=1793753838",
-    "created": "2026-11-04",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Polka Dot",
-      "available": false
-     }
-    ],
-    "code": "TY1493",
-    "date": "2026-11-04"
    },
    {
     "id": "nep-15988000522423",
@@ -16357,7 +16323,7 @@
     "colors": [
      {
       "name": "ブラック",
-      "available": true
+      "available": false
      },
      {
       "name": "パープル",
