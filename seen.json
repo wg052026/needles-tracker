@@ -10864,40 +10864,6 @@
     "date": "2025-11-06"
    },
    {
-    "id": "nep-15902269702327",
-    "title": "〈NEEDLES〉x〈WOBURN WALK〉Track Pant - Bondage / Poly Smooth",
-    "price_yen": "¥35,200",
-    "url": "https://onlinestore.nepenthes.co.jp/products/track-pant-bondage-poly-smooth",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/0T3A9103-00.jpg?v=1793348709",
-    "created": "2026-10-26",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY554",
-    "date": "2026-10-26"
-   },
-   {
-    "id": "nep-15902269374647",
-    "title": "〈NEEDLES〉x〈WOBURN WALK〉Track Jacket - Bondage / Poly Smooth",
-    "price_yen": "¥41,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/track-jacket-bondage-poly-smooth",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY553-1_jpg.jpg?v=1793175327",
-    "created": "2026-10-26",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY553",
-    "date": "2026-10-26"
-   },
-   {
     "id": "nep-15902268752055",
     "title": "〈NEEDLES〉x〈WOBURN WALK〉Track Pant - Poly Smooth",
     "price_yen": "¥24,200",
@@ -16650,7 +16616,7 @@
     "title": "NEEDLES（ニードルズ） Souvenir Jacket - Knit Pile TY245",
     "price_yen": "¥21,600",
     "url": "https://mix.tokyo/products/7856252267",
-    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7856252267-020_MAIN.jpg?v=1798625099",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7856252267-020_MAIN.jpg?v=1798660331",
     "created": "2026-09-02",
     "soldout": false,
     "colors": [
@@ -16991,6 +16957,23 @@
     ],
     "code": "",
     "date": "2026-07-03"
+   },
+   {
+    "id": "mix-7977932292161",
+    "title": "NEEDLES（ニードルズ）7 Cut Wide Tee - College",
+    "price_yen": "¥10,000",
+    "url": "https://mix.tokyo/products/7856134331",
+    "img": "https://cdn.shopify.com/s/files/1/0597/2567/6609/files/7856134331-363_MAIN.jpg?v=1786993364",
+    "created": "2026-07-14",
+    "soldout": true,
+    "colors": [
+     {
+      "name": "アザー",
+      "available": false
+     }
+    ],
+    "code": "",
+    "date": "2026-07-14"
    }
   ]
  }
