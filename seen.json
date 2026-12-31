@@ -7430,6 +7430,40 @@
     "date": "2026-11-17"
    },
    {
+    "id": "nep-15925019214007",
+    "title": "〈NEEDLES〉x〈ts(s)〉H.D. Track Pant - Tweed",
+    "price_yen": "¥60,830",
+    "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant-tweed-1",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY2101B-00_eeaee112-b775-46bb-a436-7cfe5eb126e9.jpg?v=1793946285",
+    "created": "2026-11-02",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Grey",
+      "available": true
+     }
+    ],
+    "code": "TY2101B",
+    "date": "2026-11-02"
+   },
+   {
+    "id": "nep-8859735228599",
+    "title": "〈NEEDLES〉x〈PENDLETON〉Cowichan Sweater",
+    "price_yen": "¥52,250",
+    "url": "https://onlinestore.nepenthes.co.jp/products/cowichan-sweater",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY524_OffWhite_1_6707e9c2-9bcd-4123-9b35-3bc464be41e8.jpg?v=1792544157",
+    "created": "2026-10-20",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Off White",
+      "available": true
+     }
+    ],
+    "code": "TY524",
+    "date": "2026-10-20"
+   },
+   {
     "id": "nep-8811527012535",
     "title": "〈NEEDLES〉x〈SUN SURF〉Hawaiian Shirt",
     "price_yen": "¥38,500",
@@ -7462,6 +7496,23 @@
     ],
     "code": "TY103A",
     "date": "2026-09-12"
+   },
+   {
+    "id": "nep-15902185423031",
+    "title": "Lining Cardigan - Paisley",
+    "price_yen": "¥66,000",
+    "url": "https://onlinestore.nepenthes.co.jp/products/lining-cardigan-paisley",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY420_A-Purple_1.jpg?v=1793080884",
+    "created": "2026-10-26",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Purple",
+      "available": true
+     }
+    ],
+    "code": "TY420A",
+    "date": "2026-10-26"
    },
    {
     "id": "nep-8701055860919",
@@ -7513,6 +7564,40 @@
     ],
     "code": "TY541A",
     "date": "2026-11-17"
+   },
+   {
+    "id": "nep-8664284135607",
+    "title": "Frisco Pant - Heavy Twill",
+    "price_yen": "¥16,500",
+    "url": "https://onlinestore.nepenthes.co.jp/products/frisco-pant-heavy-twill-4",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/RW214-0.jpg?v=1759044827",
+    "created": "2026-07-14",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Black",
+      "available": true
+     }
+    ],
+    "code": "TY218B",
+    "date": "2026-07-14"
+   },
+   {
+    "id": "nep-8738188591287",
+    "title": "Cowboy One-Up Shirt - Sheeting / Printed",
+    "price_yen": "¥11,550",
+    "url": "https://onlinestore.nepenthes.co.jp/products/cowboy-one-up-shirt-sheeting-printed",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY301_A-Red_1.jpg?v=1787987378",
+    "created": "2026-08-28",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Red",
+      "available": true
+     }
+    ],
+    "code": "TY301A",
+    "date": "2026-08-28"
    },
    {
     "id": "nep-8178712740023",
@@ -8722,6 +8807,23 @@
     "date": "2023-04-10"
    },
    {
+    "id": "nep-8792630853815",
+    "title": "Classic Shirt - Hibiscus Jacquard",
+    "price_yen": "¥22,550",
+    "url": "https://onlinestore.nepenthes.co.jp/products/classic-shirt-hibiscus-jacquard",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY279_A-Blue_1.jpg?v=1789878033",
+    "created": "2026-09-19",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Blue",
+      "available": true
+     }
+    ],
+    "code": "TY279A",
+    "date": "2026-09-19"
+   },
+   {
     "id": "nep-8760538366135",
     "title": "H.D. Sweat Pant - Bright Jersey",
     "price_yen": "¥23,100",
@@ -8805,6 +8907,23 @@
     ],
     "code": "TY363A",
     "date": "2026-08-01"
+   },
+   {
+    "id": "nep-8672548880567",
+    "title": "Bomber Jacket - Acrylic Fur",
+    "price_yen": "¥24,750",
+    "url": "https://onlinestore.nepenthes.co.jp/products/bomber-jacket-acrylic-fur",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY180_Dk.Purple_1.jpg?v=1784275743",
+    "created": "2026-07-17",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Dk. Purple",
+      "available": true
+     }
+    ],
+    "code": "TY180",
+    "date": "2026-07-17"
    },
    {
     "id": "nep-8666554302647",
@@ -9436,6 +9555,23 @@
     "date": "2026-09-09"
    },
    {
+    "id": "nep-8760494686391",
+    "title": "Baseball Cap - Poly Jq.",
+    "price_yen": "¥6,600",
+    "url": "https://onlinestore.nepenthes.co.jp/products/baseball-cap-poly-jq-31",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY072_B-FrogEye_1.jpg?v=1788938161",
+    "created": "2026-09-09",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Frog Eye",
+      "available": true
+     }
+    ],
+    "code": "TY072B",
+    "date": "2026-09-09"
+   },
+   {
     "id": "nep-8693349744823",
     "title": "Zipped Sweat Pant - Bright Jersey",
     "price_yen": "¥20,900",
@@ -9521,6 +9657,23 @@
     "date": "2026-08-01"
    },
    {
+    "id": "nep-8666569506999",
+    "title": "Penny Jean Jacket - Poly Twill",
+    "price_yen": "¥14,850",
+    "url": "https://onlinestore.nepenthes.co.jp/products/penny-jean-jacket-poly-twill-29",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY254_B-Green_1.jpg?v=1784172385",
+    "created": "2026-07-15",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Green",
+      "available": true
+     }
+    ],
+    "code": "TY254B",
+    "date": "2026-07-15"
+   },
+   {
     "id": "nep-8666554269879",
     "title": "Tenugui Bandana - Paisley",
     "price_yen": "¥3,520",
@@ -9553,6 +9706,23 @@
     ],
     "code": "TY055B",
     "date": "2026-07-15"
+   },
+   {
+    "id": "nep-8664285511863",
+    "title": "Papillon Emb. Boot-Cut Jean - 12oz Denim",
+    "price_yen": "¥15,950",
+    "url": "https://onlinestore.nepenthes.co.jp/products/papillon-emb-boot-cut-jean-12ozdeni",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX212-0.jpg?v=1769834587",
+    "created": "2026-07-14",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Indigo",
+      "available": true
+     }
+    ],
+    "code": "TY238",
+    "date": "2026-07-14"
    },
    {
     "id": "nep-8664268112055",
@@ -9742,6 +9912,23 @@
     "date": "2024-07-30"
    },
    {
+    "id": "nep-7443516129463",
+    "title": "Norwegian Welt Chelsea Boot / Rough Out",
+    "price_yen": "¥30,250",
+    "url": "https://onlinestore.nepenthes.co.jp/products/norwegian-welt-chelsea-boot-rough-out",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/NS327A-0_313cff8d-9a07-4ad3-9558-92ae70338c98.jpg?v=1702433985",
+    "created": "2023-12-13",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Taupe",
+      "available": true
+     }
+    ],
+    "code": "OT327A",
+    "date": "2023-12-13"
+   },
+   {
     "id": "nep-7443515769015",
     "title": "Heeled Papillon Stitched Cowboy Shoe - Suede",
     "price_yen": "¥68,200",
@@ -9859,6 +10046,57 @@
     ],
     "code": "TY252A",
     "date": "2026-10-13"
+   },
+   {
+    "id": "nep-8825497845943",
+    "title": "Papillon Emb. Straight Jean - 14W Corduroy",
+    "price_yen": "¥17,600",
+    "url": "https://onlinestore.nepenthes.co.jp/products/papillon-emb-straight-jean-14w-cord-1",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY240_B-Black_1.jpg?v=1791177452",
+    "created": "2026-10-05",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Black",
+      "available": true
+     }
+    ],
+    "code": "TY240B",
+    "date": "2026-10-05"
+   },
+   {
+    "id": "nep-8760505303223",
+    "title": "Shawl Collar Coat - Wool Jacquard",
+    "price_yen": "¥60,500",
+    "url": "https://onlinestore.nepenthes.co.jp/products/shawl-collar-coat-wool-jacquard-1",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY122_B-Papillon_1.jpg?v=1789000836",
+    "created": "2026-09-09",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Papillon",
+      "available": true
+     }
+    ],
+    "code": "TY122B",
+    "date": "2026-09-09"
+   },
+   {
+    "id": "nep-8760494817463",
+    "title": "Baseball Cap - Poly Jq.",
+    "price_yen": "¥6,600",
+    "url": "https://onlinestore.nepenthes.co.jp/products/baseball-cap-poly-jq-32",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY072_C-Vortex_1.jpg?v=1788938174",
+    "created": "2026-09-09",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Vortex",
+      "available": true
+     }
+    ],
+    "code": "TY072C",
+    "date": "2026-09-09"
    },
    {
     "id": "nep-8733367304375",
@@ -9997,6 +10235,23 @@
     "date": "2026-08-01"
    },
    {
+    "id": "nep-8693332017335",
+    "title": "Easy Blazer - Wool Moleskin",
+    "price_yen": "¥55,000",
+    "url": "https://onlinestore.nepenthes.co.jp/products/easy-blazer-wool-moleskin",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY115_A-Camel_1.jpg?v=1785647682",
+    "created": "2026-08-01",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Camel",
+      "available": true
+     }
+    ],
+    "code": "TY115A",
+    "date": "2026-08-01"
+   },
+   {
     "id": "nep-8693330215095",
     "title": "Bucket Hat - Shetland Wool",
     "price_yen": "¥11,000",
@@ -10029,6 +10284,40 @@
     ],
     "code": "TY055A",
     "date": "2026-07-15"
+   },
+   {
+    "id": "nep-8664284037303",
+    "title": "Frisco Pant - Heavy Twill",
+    "price_yen": "¥16,500",
+    "url": "https://onlinestore.nepenthes.co.jp/products/frisco-pant-heavy-twill-3",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX179A-0.jpg?v=1774074669",
+    "created": "2026-07-14",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Purple",
+      "available": true
+     }
+    ],
+    "code": "TY218A",
+    "date": "2026-07-14"
+   },
+   {
+    "id": "nep-8664283971767",
+    "title": "Frisco Jacket - Heavy Twill",
+    "price_yen": "¥21,450",
+    "url": "https://onlinestore.nepenthes.co.jp/products/frisco-jacket-heavy-twill-1",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/RW213-0.jpg?v=1759044801",
+    "created": "2026-07-14",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Black",
+      "available": true
+     }
+    ],
+    "code": "TY215B",
+    "date": "2026-07-14"
    },
    {
     "id": "nep-8664270373047",
@@ -10490,6 +10779,23 @@
     "date": "2024-07-02"
    },
    {
+    "id": "nep-7443516162231",
+    "title": "Norwegian Welt Chelsea Boot / Rough Out",
+    "price_yen": "¥30,250",
+    "url": "https://onlinestore.nepenthes.co.jp/products/norwegian-welt-chelsea-boot-rough-out-1",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/NS327B-0_9ee72152-64c7-4ec9-9527-52771a6a30d3.jpg?v=1702433995",
+    "created": "2023-12-13",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Dk. Brown",
+      "available": true
+     }
+    ],
+    "code": "OT327B",
+    "date": "2023-12-13"
+   },
+   {
     "id": "nep-7443516063927",
     "title": "Tassel Bit Slip-On Chukka Boot / Rough Out",
     "price_yen": "¥52,800",
@@ -10641,6 +10947,23 @@
     ],
     "code": "RW429B",
     "date": "2025-11-06"
+   },
+   {
+    "id": "nep-7890984534199",
+    "title": "〈NEEDLES〉x〈REEBOK〉 Instapump Fury 94",
+    "price_yen": "¥20,790",
+    "url": "https://onlinestore.nepenthes.co.jp/products/insta-pump-fury-95",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/BGE-0.jpg?v=1731032662",
+    "created": "2024-11-08",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Beige",
+      "available": true
+     }
+    ],
+    "code": "PU395B",
+    "date": "2024-11-08"
    },
    {
     "id": "nep-8855959863479",
@@ -10862,6 +11185,23 @@
     ],
     "code": "RW428C",
     "date": "2025-11-06"
+   },
+   {
+    "id": "nep-8859732705463",
+    "title": "〈NEEDLES〉x〈PENDLETON〉Shawl Collar Coat - Wool Plaid Melton",
+    "price_yen": "¥85,250",
+    "url": "https://onlinestore.nepenthes.co.jp/products/shawl-collar-coat-wool-plaid-melton-1",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY520_B-Blue_1_bfeac1f1-2332-4ba5-856b-b5e019bd3aa7.jpg?v=1792545005",
+    "created": "2026-10-20",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Blue",
+      "available": true
+     }
+    ],
+    "code": "TY520B",
+    "date": "2026-10-20"
    },
    {
     "id": "nep-15902268752055",
@@ -11185,6 +11525,23 @@
     ],
     "code": "TY570H",
     "date": "2026-07-10"
+   },
+   {
+    "id": "nep-15968593412279",
+    "title": "B.B. Jacket - Wool Melton / Leopard",
+    "price_yen": "¥82,500",
+    "url": "https://onlinestore.nepenthes.co.jp/products/b-b-jacket-wool-melton-leopard",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY163_Black_1_19d00ef5-e43f-47bf-aff1-89a47afabcab.jpg?v=1794962700",
+    "created": "2026-11-17",
+    "soldout": false,
+    "colors": [
+     {
+      "name": "Black",
+      "available": true
+     }
+    ],
+    "code": "TY163",
+    "date": "2026-11-17"
    },
    {
     "id": "nep-15968600654007",
@@ -13369,11 +13726,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/silk-scarf-5",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/UZ355_D-Black_1.jpg?v=1797847730",
     "created": "2026-12-21",
-    "soldout": false,
+    "soldout": true,
     "colors": [
      {
       "name": "Black",
-      "available": true
+      "available": false
      }
     ],
     "code": "UZ355D",
