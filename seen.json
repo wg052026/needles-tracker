@@ -7498,23 +7498,6 @@
     "date": "2026-09-12"
    },
    {
-    "id": "nep-15902185423031",
-    "title": "Lining Cardigan - Paisley",
-    "price_yen": "¥66,000",
-    "url": "https://onlinestore.nepenthes.co.jp/products/lining-cardigan-paisley",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY420_A-Purple_1.jpg?v=1793080884",
-    "created": "2026-10-26",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": true
-     }
-    ],
-    "code": "TY420A",
-    "date": "2026-10-26"
-   },
-   {
     "id": "nep-8701055860919",
     "title": "Narrow Track Pant - C/PE Velour",
     "price_yen": "¥28,600",
@@ -9657,23 +9640,6 @@
     "date": "2026-08-01"
    },
    {
-    "id": "nep-8666569506999",
-    "title": "Penny Jean Jacket - Poly Twill",
-    "price_yen": "¥14,850",
-    "url": "https://onlinestore.nepenthes.co.jp/products/penny-jean-jacket-poly-twill-29",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY254_B-Green_1.jpg?v=1784172385",
-    "created": "2026-07-15",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Green",
-      "available": true
-     }
-    ],
-    "code": "TY254B",
-    "date": "2026-07-15"
-   },
-   {
     "id": "nep-8666554269879",
     "title": "Tenugui Bandana - Paisley",
     "price_yen": "¥3,520",
@@ -9706,23 +9672,6 @@
     ],
     "code": "TY055B",
     "date": "2026-07-15"
-   },
-   {
-    "id": "nep-8664285511863",
-    "title": "Papillon Emb. Boot-Cut Jean - 12oz Denim",
-    "price_yen": "¥15,950",
-    "url": "https://onlinestore.nepenthes.co.jp/products/papillon-emb-boot-cut-jean-12ozdeni",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/SX212-0.jpg?v=1769834587",
-    "created": "2026-07-14",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Indigo",
-      "available": true
-     }
-    ],
-    "code": "TY238",
-    "date": "2026-07-14"
    },
    {
     "id": "nep-8664268112055",
