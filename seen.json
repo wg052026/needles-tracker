@@ -7447,23 +7447,6 @@
     "date": "2026-11-02"
    },
    {
-    "id": "nep-8859735228599",
-    "title": "〈NEEDLES〉x〈PENDLETON〉Cowichan Sweater",
-    "price_yen": "¥52,250",
-    "url": "https://onlinestore.nepenthes.co.jp/products/cowichan-sweater",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY524_OffWhite_1_6707e9c2-9bcd-4123-9b35-3bc464be41e8.jpg?v=1792544157",
-    "created": "2026-10-20",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Off White",
-      "available": true
-     }
-    ],
-    "code": "TY524",
-    "date": "2026-10-20"
-   },
-   {
     "id": "nep-8811527012535",
     "title": "〈NEEDLES〉x〈SUN SURF〉Hawaiian Shirt",
     "price_yen": "¥38,500",
@@ -7564,23 +7547,6 @@
     ],
     "code": "TY218B",
     "date": "2026-07-14"
-   },
-   {
-    "id": "nep-8738188591287",
-    "title": "Cowboy One-Up Shirt - Sheeting / Printed",
-    "price_yen": "¥11,550",
-    "url": "https://onlinestore.nepenthes.co.jp/products/cowboy-one-up-shirt-sheeting-printed",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY301_A-Red_1.jpg?v=1787987378",
-    "created": "2026-08-28",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Red",
-      "available": true
-     }
-    ],
-    "code": "TY301A",
-    "date": "2026-08-28"
    },
    {
     "id": "nep-8178712740023",
@@ -15924,7 +15890,7 @@
     "colors": [
      {
       "name": "ブラック",
-      "available": true
+      "available": false
      },
      {
       "name": "ブラウン",
