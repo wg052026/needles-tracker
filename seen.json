@@ -7311,23 +7311,6 @@
     "date": "2026-10-19"
    },
    {
-    "id": "nep-8672552517815",
-    "title": "Rib Collar Track Jacket - C/PE Velour",
-    "price_yen": "¥34,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/rib-collar-track-jacket-c-pevelour-2",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY358_C-Charcoal_1_c2fd0926-8162-472c-9044-71e9f07d616b.jpg?v=1785121844",
-    "created": "2026-07-17",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Charcoal",
-      "available": false
-     }
-    ],
-    "code": "TY358C",
-    "date": "2026-07-17"
-   },
-   {
     "id": "nep-8760535449783",
     "title": "Boot-Cut Track Pant - C/PE Velour",
     "price_yen": "¥28,600",
@@ -7481,23 +7464,6 @@
     "date": "2026-09-12"
    },
    {
-    "id": "nep-8701055860919",
-    "title": "Narrow Track Pant - C/PE Velour",
-    "price_yen": "¥28,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/narrow-track-pant-c-pe-velour-26",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY360_A-Green_1.jpg?v=1786167050",
-    "created": "2026-08-07",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Green",
-      "available": true
-     }
-    ],
-    "code": "TY360A",
-    "date": "2026-08-07"
-   },
-   {
     "id": "nep-15968599703735",
     "title": "〈NEEDLES〉x〈VANS〉Track Jacket - Poly Jacquard",
     "price_yen": "¥30,800",
@@ -7614,23 +7580,6 @@
      }
     ],
     "code": "TY375B",
-    "date": "2026-10-19"
-   },
-   {
-    "id": "nep-8855960486071",
-    "title": "Deconstructed Zipped Sweat",
-    "price_yen": "¥42,900",
-    "url": "https://onlinestore.nepenthes.co.jp/products/deconstructed-zipped-sweat-4",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY375_A-H.Grey_1.jpg?v=1792394392",
-    "created": "2026-10-19",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "H. Grey",
-      "available": true
-     }
-    ],
-    "code": "TY375A",
     "date": "2026-10-19"
    },
    {
@@ -7904,23 +7853,6 @@
     ],
     "code": "SX413B",
     "date": "2026-01-23"
-   },
-   {
-    "id": "nep-8693348827319",
-    "title": "Boot-Cut Track Pant - Poly Smooth",
-    "price_yen": "¥23,100",
-    "url": "https://onlinestore.nepenthes.co.jp/products/boot-cut-track-pant-poly-smooth-29",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY353C-0.jpg?v=1785984396",
-    "created": "2026-08-01",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "TY353C",
-    "date": "2026-08-01"
    },
    {
     "id": "nep-8664293540023",
@@ -8278,40 +8210,6 @@
     ],
     "code": "TY398B",
     "date": "2026-09-26"
-   },
-   {
-    "id": "nep-8711707984055",
-    "title": "Dolman Sleeve Track Jacket - Bright Jersey",
-    "price_yen": "¥30,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/dolman-slv-track-jkt-bright-jersey-4",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY362_B-Purple_1.jpg?v=1786768819",
-    "created": "2026-08-14",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Purple",
-      "available": true
-     }
-    ],
-    "code": "TY362B",
-    "date": "2026-08-14"
-   },
-   {
-    "id": "nep-8711707820215",
-    "title": "Dolman Sleeve Track Jacket - Bright Jersey",
-    "price_yen": "¥30,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/dolman-slv-track-jkt-bright-jersey-3",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY362_A-Navy_1.jpg?v=1786768800",
-    "created": "2026-08-14",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Navy",
-      "available": true
-     }
-    ],
-    "code": "TY362A",
-    "date": "2026-08-14"
    },
    {
     "id": "nep-8573781672119",
@@ -8787,23 +8685,6 @@
      }
     ],
     "code": "TY369B",
-    "date": "2026-09-09"
-   },
-   {
-    "id": "nep-8760535187639",
-    "title": "Boot-Cut Track Pant - C/PE Velour",
-    "price_yen": "¥28,600",
-    "url": "https://onlinestore.nepenthes.co.jp/products/boot-cut-track-pant-c-pe-velour-9",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY361_B-Navy_1.jpg?v=1789007527",
-    "created": "2026-09-09",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Navy",
-      "available": true
-     }
-    ],
-    "code": "TY361B",
     "date": "2026-09-09"
    },
    {
@@ -10198,23 +10079,6 @@
      }
     ],
     "code": "TY218A",
-    "date": "2026-07-14"
-   },
-   {
-    "id": "nep-8664283971767",
-    "title": "Frisco Jacket - Heavy Twill",
-    "price_yen": "¥21,450",
-    "url": "https://onlinestore.nepenthes.co.jp/products/frisco-jacket-heavy-twill-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/RW213-0.jpg?v=1759044801",
-    "created": "2026-07-14",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Black",
-      "available": true
-     }
-    ],
-    "code": "TY215B",
     "date": "2026-07-14"
    },
    {
@@ -11813,23 +11677,6 @@
      }
     ],
     "code": "UZ093B",
-    "date": "2026-12-13"
-   },
-   {
-    "id": "nep-16062949195959",
-    "title": "Jean Jacket - Poly Taffeta Jacquard",
-    "price_yen": "¥41,800",
-    "url": "https://onlinestore.nepenthes.co.jp/products/jean-jacket-poly-taffeta-jacquard",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/UZ093_A-Green_1.jpg?v=1797157634",
-    "created": "2026-12-13",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Green",
-      "available": true
-     }
-    ],
-    "code": "UZ093A",
     "date": "2026-12-13"
    },
    {
@@ -13598,23 +13445,6 @@
      }
     ],
     "code": "UZ355C",
-    "date": "2026-12-21"
-   },
-   {
-    "id": "nep-16102805209271",
-    "title": "Silk Scarf",
-    "price_yen": "¥25,300",
-    "url": "https://onlinestore.nepenthes.co.jp/products/silk-scarf-5",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/UZ355_D-Black_1.jpg?v=1797847730",
-    "created": "2026-12-21",
-    "soldout": true,
-    "colors": [
-     {
-      "name": "Black",
-      "available": false
-     }
-    ],
-    "code": "UZ355D",
     "date": "2026-12-21"
    },
    {
