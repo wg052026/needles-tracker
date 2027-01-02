@@ -7385,11 +7385,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/h-d-track-pant-poly-smooth-38",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY355C-0.jpg?v=1789023021",
     "created": "2026-09-09",
-    "soldout": true,
+    "soldout": false,
     "colors": [
      {
       "name": "Black",
-      "available": false
+      "available": true
      }
     ],
     "code": "TY355C",
@@ -8286,11 +8286,11 @@
     "url": "https://onlinestore.nepenthes.co.jp/products/dolman-slv-track-jkt-bright-jersey-4",
     "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY362_B-Purple_1.jpg?v=1786768819",
     "created": "2026-08-14",
-    "soldout": true,
+    "soldout": false,
     "colors": [
      {
       "name": "Purple",
-      "available": false
+      "available": true
      }
     ],
     "code": "TY362B",
@@ -8856,23 +8856,6 @@
     ],
     "code": "TY363A",
     "date": "2026-08-01"
-   },
-   {
-    "id": "nep-8672548880567",
-    "title": "Bomber Jacket - Acrylic Fur",
-    "price_yen": "¥24,750",
-    "url": "https://onlinestore.nepenthes.co.jp/products/bomber-jacket-acrylic-fur",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY180_Dk.Purple_1.jpg?v=1784275743",
-    "created": "2026-07-17",
-    "soldout": false,
-    "colors": [
-     {
-      "name": "Dk. Purple",
-      "available": true
-     }
-    ],
-    "code": "TY180",
-    "date": "2026-07-17"
    },
    {
     "id": "nep-8666554302647",
@@ -11085,21 +11068,21 @@
     "date": "2025-11-06"
    },
    {
-    "id": "nep-8859732705463",
-    "title": "〈NEEDLES〉x〈PENDLETON〉Shawl Collar Coat - Wool Plaid Melton",
-    "price_yen": "¥85,250",
-    "url": "https://onlinestore.nepenthes.co.jp/products/shawl-collar-coat-wool-plaid-melton-1",
-    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY520_B-Blue_1_bfeac1f1-2332-4ba5-856b-b5e019bd3aa7.jpg?v=1792545005",
-    "created": "2026-10-20",
+    "id": "nep-15902179754167",
+    "title": "4 Pockets Jacket - Cotton Velvet",
+    "price_yen": "¥30,250",
+    "url": "https://onlinestore.nepenthes.co.jp/products/4-pockets-jacket-cotton-velvet",
+    "img": "https://cdn.shopify.com/s/files/1/0597/8020/2679/files/TY149_A-Purple_1.jpg?v=1793081308",
+    "created": "2026-10-26",
     "soldout": false,
     "colors": [
      {
-      "name": "Blue",
+      "name": "Purple",
       "available": true
      }
     ],
-    "code": "TY520B",
-    "date": "2026-10-20"
+    "code": "TY149A",
+    "date": "2026-10-26"
    },
    {
     "id": "nep-15902268752055",
